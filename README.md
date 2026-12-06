@@ -1,6 +1,6 @@
 # Danish Ahmed, Portfolio
 
-**AI Engineer & Systems Architect** · Karachi, Pakistan
+**Full-Stack & AI / LLM Systems Engineer** · Karachi, Pakistan
 Building production AI agents, ML pipelines, and automation systems that ship.
 
 🌐 **Live site:** [danish-ahmed-head.github.io](https://danish-ahmed-head.github.io/)
