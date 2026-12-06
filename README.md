@@ -23,7 +23,7 @@ end-to-end automation deployed on hardened infrastructure. Available for global 
 | **AQI Forecasting** | ML air-quality forecasting system | Live 72-hour forecasts (Ridge Regression) |
 | **Healthcare Translation** | Real-time speech-to-text medical translation web app | Deployed live |
 | **AKU Power BI Documentation** | User guides and technical documentation for 8 institutional dashboards | Tutorial video, presented to the Director of IDAR |
-| **Barakah Abaya** | Production e-commerce platform (Next.js 16, Payload CMS, PostgreSQL) | 31 audit fixes · 56 E2E + 245 unit tests |
+| **Barakah Abaya** | Production e-commerce platform (Next.js 16, Payload CMS, PostgreSQL) | 31 audit fixes · 63 E2E + 319 Vitest tests |
 | **DataRaasta** | Private file-sharing web app on Google Drive (Cloudflare Workers, D1, React) | Browser-to-Drive uploads, owner token stored encrypted |
 
 ## Tech

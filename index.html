@@ -44,13 +44,6 @@ html{scroll-behavior:smooth;}
 body{font-family:var(--sans);background:var(--ivory);color:var(--navy);overflow-x:hidden;}
 
 /* CURSOR GLOW */
-.cursor-glow{
-  width:300px;height:300px;
-  background:radial-gradient(circle,rgba(201,168,76,0.07) 0%,transparent 70%);
-  position:fixed;pointer-events:none;z-index:9999;
-  transform:translate(-50%,-50%);
-  transition:opacity 0.3s;
-}
 
 /* PROGRESS BAR */
 #progress{
@@ -72,7 +65,7 @@ nav{
 .nav-logo span{color:var(--gold-ink);}
 .nav-links{display:flex;gap:2.2rem;list-style:none;}
 .nav-links a{
-  font-size:0.72rem;font-weight:500;letter-spacing:0.14em;
+  font-size:0.78rem;font-weight:500;letter-spacing:0.14em;
   text-transform:uppercase;color:var(--text-mid);text-decoration:none;
   position:relative;transition:color 0.25s;
 }
@@ -83,7 +76,7 @@ nav{
 .nav-links a:hover{color:var(--gold);}
 .nav-links a:hover::after{width:100%;}
 .nav-cta{
-  font-size:0.72rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;
   color:var(--gold-ink);text-decoration:none;border:1px solid var(--gold);
   padding:0.55rem 1.4rem;border-radius:2px;transition:all 0.25s;
 }
@@ -109,18 +102,6 @@ nav{
   background:var(--linen);z-index:0;
   clip-path:polygon(6% 0,100% 0,100% 100%,0% 100%);
 }
-.hero-particles{position:absolute;inset:0;z-index:0;pointer-events:none;}
-.particle{
-  position:absolute;width:2px;height:2px;border-radius:50%;
-  background:var(--gold);opacity:0;
-  animation:float-particle linear infinite;
-}
-@keyframes float-particle{
-  0%{opacity:0;transform:translateY(0) scale(0);}
-  20%{opacity:0.6;}
-  80%{opacity:0.3;}
-  100%{opacity:0;transform:translateY(-120px) scale(1);}
-}
 .hero-left{position:relative;z-index:1;padding-right:3rem;}
 .hero-eyebrow{
   display:flex;align-items:center;gap:0.8rem;
@@ -129,7 +110,7 @@ nav{
 }
 .hero-eyebrow::before{content:'';display:block;width:2rem;height:1px;background:var(--gold);}
 .hero-eyebrow span{
-  font-size:0.7rem;font-weight:600;letter-spacing:0.22em;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.14em;
   text-transform:uppercase;color:var(--gold-ink);
 }
 .hero-name{
@@ -138,7 +119,6 @@ nav{
   letter-spacing:-0.01em;margin-bottom:0.3rem;
   opacity:0;animation:slide-up 0.9s 0.35s forwards;
 }
-.hero-name em{font-style:italic;color:var(--gold-ink);}
 .hero-title{
   font-family:var(--serif);font-size:clamp(1.1rem,2vw,1.7rem);
   font-weight:300;color:var(--text-mid);margin-bottom:1.8rem;
@@ -155,7 +135,7 @@ nav{
   opacity:0;animation:slide-up 0.9s 0.8s forwards;
 }
 .btn-primary{
-  font-size:0.72rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;
   color:var(--ivory);background:var(--navy);text-decoration:none;
   padding:0.85rem 2rem;border-radius:2px;border:1px solid var(--navy);
   transition:all 0.25s;position:relative;overflow:hidden;
@@ -168,7 +148,7 @@ nav{
 .btn-primary span{position:relative;z-index:1;}
 .btn-primary:hover{border-color:var(--gold);}
 .btn-ghost{
-  font-size:0.72rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;
+  font-size:0.78rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;
   color:var(--text-mid);text-decoration:none;display:flex;align-items:center;gap:0.5rem;
   transition:color 0.25s;
 }
@@ -212,7 +192,7 @@ nav{
   color:var(--gold);line-height:1;
 }
 .badge-label{
-  font-size:0.7rem;font-weight:500;letter-spacing:0.16em;
+  font-size:0.78rem;font-weight:500;letter-spacing:0.14em;
   text-transform:uppercase;color:rgba(255,255,255,0.65);margin-top:0.25rem;
 }
 .hero-badge2{
@@ -228,7 +208,7 @@ nav{
 }
 @keyframes pulse-dot{0%,100%{opacity:1;}50%{opacity:0.3;}}
 .badge2-text{
-  font-size:0.7rem;font-weight:600;letter-spacing:0.14em;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.14em;
   text-transform:uppercase;color:var(--text-mid);
 }
 
@@ -257,7 +237,7 @@ section{padding:7rem 4rem;}
   content:'';display:block;width:1.8rem;height:1px;background:var(--gold);
 }
 .section-label span{
-  font-size:0.7rem;font-weight:600;letter-spacing:0.24em;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.14em;
   text-transform:uppercase;color:var(--gold-ink);
 }
 .section-title{
@@ -305,7 +285,7 @@ section{padding:7rem 4rem;}
 }
 .skill-card:hover .skill-card-accent{width:100%;}
 .skill-cat{
-  font-size:0.7rem;font-weight:600;letter-spacing:0.22em;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.14em;
   text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem;
 }
 .skill-name{
@@ -314,14 +294,14 @@ section{padding:7rem 4rem;}
 }
 .skill-tags{display:flex;flex-wrap:wrap;gap:0.35rem;}
 .skill-tag{
-  font-size:0.7rem;font-weight:400;letter-spacing:0.05em;
+  font-size:0.78rem;font-weight:400;letter-spacing:0.03em;
   color:rgba(249,245,238,0.5);
   background:rgba(255,255,255,0.04);
   border:1px solid rgba(255,255,255,0.07);
   padding:0.28rem 0.65rem;border-radius:1px;
   transition:color 0.25s,border-color 0.25s;
 }
-.skill-card:hover .skill-tag{color:rgba(249,245,238,0.75);border-color:rgba(201,168,76,0.2);}
+.skill-card:hover .skill-tag{color:rgba(249,245,238,0.75);border-color:rgba(201,168,76,0.85);}
 
 /* EXPERIENCE */
 #experience{background:var(--ivory);}
@@ -343,11 +323,11 @@ section{padding:7rem 4rem;}
   text-align:right;padding-top:0.1rem;
 }
 .t-date-range{
-  font-size:0.7rem;font-weight:600;letter-spacing:0.08em;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.03em;
   color:var(--gold-ink);line-height:1.5;
 }
 .t-date-co{
-  font-size:0.7rem;font-weight:400;color:var(--text-muted);
+  font-size:0.78rem;font-weight:400;color:var(--text-muted);
   letter-spacing:0.04em;margin-top:0.3rem;
 }
 .t-spine{
@@ -372,11 +352,11 @@ section{padding:7rem 4rem;}
   color:var(--navy);margin-bottom:0.15rem;
 }
 .t-company{
-  font-size:0.7rem;font-weight:600;letter-spacing:0.12em;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.12em;
   text-transform:uppercase;color:var(--gold-ink);margin-bottom:0.3rem;
 }
 .t-meta{
-  font-size:0.72rem;font-weight:300;color:var(--text-muted);
+  font-size:0.78rem;font-weight:300;color:var(--text-muted);
   margin-bottom:0.9rem;font-style:italic;
 }
 .t-bullets{list-style:none;display:flex;flex-direction:column;gap:0.5rem;}
@@ -392,7 +372,7 @@ section{padding:7rem 4rem;}
   display:flex;flex-wrap:wrap;gap:0.35rem;margin-top:0.9rem;
 }
 .t-stack-tag{
-  font-size:0.7rem;font-weight:500;letter-spacing:0.08em;
+  font-size:0.78rem;font-weight:500;letter-spacing:0.03em;
   text-transform:uppercase;color:var(--navy);
   background:var(--linen);border:1px solid var(--linen-dark);
   padding:0.25rem 0.7rem;border-radius:1px;
@@ -420,18 +400,18 @@ section{padding:7rem 4rem;}
 }
 .proj-award{
   display:inline-flex;align-items:center;gap:0.4rem;
-  font-size:0.7rem;font-weight:600;letter-spacing:0.18em;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.14em;
   text-transform:uppercase;color:var(--gold-ink);
   border:1px solid rgba(201,168,76,0.4);
   padding:0.3rem 0.8rem;border-radius:20px;margin-bottom:1.2rem;
 }
-.proj-award::before{content:'✦';font-size:0.7rem;}
+.proj-award::before{content:'✦';font-size:0.78rem;}
 .proj-name{
   font-family:var(--serif);font-size:1.8rem;font-weight:400;
   color:var(--navy);line-height:1.15;margin-bottom:0.3rem;
 }
 .proj-sub{
-  font-size:0.75rem;font-weight:400;color:var(--text-muted);
+  font-size:0.8rem;font-weight:400;color:var(--text-muted);
   margin-bottom:1.1rem;letter-spacing:0.04em;
 }
 .proj-desc{
@@ -439,8 +419,10 @@ section{padding:7rem 4rem;}
   color:var(--text-mid);margin-bottom:1.5rem;
 }
 .proj-tech{display:flex;flex-wrap:wrap;gap:0.4rem;}
+.live-link{color:var(--gold-ink);text-decoration:underline;text-underline-offset:3px;}
+.proj-links{margin:0.2rem 0 0.9rem;font-size:0.8rem;display:flex;gap:1rem;flex-wrap:wrap;}
 .proj-tech span{
-  font-size:0.7rem;font-weight:500;letter-spacing:0.1em;
+  font-size:0.78rem;font-weight:500;letter-spacing:0.1em;
   text-transform:uppercase;color:var(--navy);
   background:var(--linen);border:1px solid var(--linen-dark);
   padding:0.28rem 0.7rem;border-radius:1px;
@@ -455,7 +437,7 @@ section{padding:7rem 4rem;}
   color:var(--navy);line-height:1;
 }
 .metric-lbl{
-  font-size:0.7rem;font-weight:500;letter-spacing:0.14em;
+  font-size:0.78rem;font-weight:500;letter-spacing:0.14em;
   text-transform:uppercase;color:var(--text-muted);margin-top:0.2rem;
 }
 /* small project card */
@@ -466,7 +448,7 @@ section{padding:7rem 4rem;}
 .proj-link{
   display:inline-flex;align-items:center;gap:0.5rem;
   margin-top:1.2rem;
-  font-size:0.7rem;font-weight:600;letter-spacing:0.14em;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.14em;
   text-transform:uppercase;color:var(--gold-ink);
   text-decoration:none;
   border:1px solid rgba(138,111,48,0.35);
@@ -484,7 +466,7 @@ section{padding:7rem 4rem;}
 .proj-card.openclaw-featured{
   grid-column:1/-1;
   background:linear-gradient(135deg,var(--ivory) 60%,rgba(201,168,76,0.06) 100%);
-  border-color:rgba(201,168,76,0.25);
+  border-color:rgba(201,168,76,0.85);
   display:grid;grid-template-columns:1fr auto;gap:2.5rem;
 }
 .proj-card.openclaw-featured:hover{
@@ -493,7 +475,7 @@ section{padding:7rem 4rem;}
 }
 .oc-live-badge{
   display:inline-flex;align-items:center;gap:0.45rem;
-  font-size:0.7rem;font-weight:600;letter-spacing:0.18em;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.14em;
   text-transform:uppercase;color:#6FCF97;
   background:rgba(111,207,151,0.08);
   border:1px solid rgba(111,207,151,0.25);
@@ -507,7 +489,7 @@ section{padding:7rem 4rem;}
 }
 .oc-client-tag{
   display:inline-flex;align-items:center;gap:0.35rem;
-  font-size:0.7rem;font-weight:600;letter-spacing:0.14em;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.14em;
   text-transform:uppercase;color:var(--gold-ink);
   background:rgba(201,168,76,0.08);
   border:1px solid rgba(201,168,76,0.2);
@@ -541,7 +523,7 @@ section{padding:7rem 4rem;}
   font-weight:400;color:var(--gold-ink);
 }
 .hl-lbl{
-  font-size:0.7rem;font-weight:500;letter-spacing:0.14em;
+  font-size:0.78rem;font-weight:500;letter-spacing:0.14em;
   text-transform:uppercase;color:var(--text-muted);margin-top:0.2rem;
 }
 .edu-block{}
@@ -559,12 +541,12 @@ section{padding:7rem 4rem;}
   margin-bottom:0.5rem;
 }
 .edu-cgpa{
-  font-size:0.7rem;font-weight:600;letter-spacing:0.1em;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.1em;
   color:var(--gold-ink);margin-bottom:0.6rem;
 }
 .edu-certs{display:flex;flex-wrap:wrap;gap:0.35rem;}
 .edu-cert{
-  font-size:0.7rem;font-weight:500;letter-spacing:0.07em;
+  font-size:0.78rem;font-weight:500;letter-spacing:0.03em;
   color:var(--gold-ink);
   background:rgba(201,168,76,0.07);
   border:1px solid rgba(201,168,76,0.2);
@@ -578,13 +560,13 @@ section{padding:7rem 4rem;}
   border-radius:2px;
 }
 .lang-title{
-  font-size:0.7rem;font-weight:600;letter-spacing:0.18em;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.14em;
   text-transform:uppercase;color:var(--text-muted);margin-bottom:0.7rem;
 }
 .lang-items{display:flex;gap:1.5rem;}
 .lang-item{}
 .lang-name{font-size:0.82rem;font-weight:500;color:var(--navy);}
-.lang-level{font-size:0.7rem;font-weight:300;color:var(--text-muted);}
+.lang-level{font-size:0.78rem;font-weight:300;color:var(--text-muted);}
 
 /* CONTACT */
 #contact{
@@ -615,7 +597,7 @@ section{padding:7rem 4rem;}
   font-size:0.8rem;color:var(--gold);flex-shrink:0;
 }
 .cl-label{
-  font-size:0.7rem;font-weight:600;letter-spacing:0.18em;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.14em;
   text-transform:uppercase;color:var(--gold);margin-bottom:0.1rem;
 }
 .cl-value{font-size:0.8rem;font-weight:300;color:rgba(249,245,238,0.75);}
@@ -623,7 +605,7 @@ section{padding:7rem 4rem;}
 .contact-link:hover .cl-arrow{opacity:1;transform:translateX(4px);}
 .avail-badge{
   display:inline-flex;align-items:center;gap:0.5rem;
-  font-size:0.7rem;font-weight:600;letter-spacing:0.18em;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.14em;
   text-transform:uppercase;color:#6FCF97;
   background:rgba(111,207,151,0.08);
   border:1px solid rgba(111,207,151,0.2);
@@ -643,7 +625,7 @@ section{padding:7rem 4rem;}
   display:flex;flex-wrap:wrap;gap:0.4rem;margin-bottom:2rem;
 }
 .open-to span{
-  font-size:0.7rem;font-weight:500;letter-spacing:0.1em;
+  font-size:0.78rem;font-weight:500;letter-spacing:0.1em;
   text-transform:uppercase;
   color:rgba(249,245,238,0.5);
   border:1px solid rgba(255,255,255,0.08);
@@ -652,26 +634,10 @@ section{padding:7rem 4rem;}
 .footer-sig{
   font-family:var(--serif);font-size:2rem;
   font-weight:300;font-style:italic;
-  color:rgba(201,168,76,0.18);margin-top:2rem;
+  color:rgba(201,168,76,0.85);margin-top:2rem;
 }
 
 /* SCROLL PAGE INDICATOR */
-.scroll-indicator{
-  position:fixed;right:1.8rem;top:50%;
-  transform:translateY(-50%);
-  display:flex;flex-direction:column;
-  align-items:center;gap:0.5rem;z-index:400;
-}
-.scroll-dot{
-  width:5px;height:5px;border-radius:50%;
-  background:var(--linen-dark);cursor:pointer;
-  transition:all 0.3s;border:1px solid transparent;
-}
-.scroll-dot.active{
-  background:var(--gold);
-  transform:scale(1.4);
-  border-color:rgba(201,168,76,0.3);
-}
 
 /* RESPONSIVE */
 @media(max-width:900px){
@@ -710,6 +676,37 @@ section{padding:7rem 4rem;}
   .proj-metric{border-right:none;border-left:2px solid var(--gold);padding-right:0;padding-left:0.8rem;}
 }
 
+.hero-name em{font-style:italic;color:var(--gold-ink);}
+.oc-h1 em{font-style:italic;color:var(--gold);}
+/* ── RESPONSIVE: small screens and in-between sizes ── */
+html,body{max-width:100%;overflow-x:hidden;}
+img,video,svg{max-width:100%;height:auto;}
+.hero-left,.proj-card,.projects-grid>*{min-width:0;}
+@media(max-width:900px){
+  .hero-left{padding-right:0;}
+  #contact{padding:4rem 1.5rem;}
+  .oc-live-table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  .oc-infra-grid>*,.oc-cert-grid>*,.oc-case-metrics>*{min-width:0;}
+  .proj-metrics{width:100%;}
+  .proj-metric{min-width:0;max-width:100%;}
+  .hero-actions{flex-wrap:wrap;gap:0.9rem 1.2rem;}
+  .proj-metrics{min-width:0;text-align:left;}
+  .proj-links{gap:0.6rem 1rem;}
+  h1,h2,h3,p,li{overflow-wrap:anywhere;}
+}
+@media(min-width:901px) and (max-width:1100px){
+  nav{padding-left:2rem;padding-right:2rem;}
+  .hero{padding-left:2rem;padding-right:2rem;}
+  section{padding-left:2rem;padding-right:2rem;}
+}
+@media(max-width:480px){
+  nav{padding:0.9rem 1.1rem;}
+  #contact{padding:3.2rem 1.1rem;}
+  .hero{padding:6rem 1.1rem 2.5rem;}
+  section{padding:3.2rem 1.1rem;}
+  .btn-primary,.btn-ghost{padding-left:1.4rem;padding-right:1.4rem;}
+}
+
 /* ── OPENCLAW EMBEDDED PAGE ── */
 #openclaw{display:none;background:#050D18;position:relative;overflow:hidden;}
 #openclaw.oc-open{display:block;}
@@ -733,13 +730,13 @@ section{padding:7rem 4rem;}
 .oc-nav-name span{color:var(--gold);}
 .oc-nav-links{display:flex;gap:2rem;list-style:none;}
 .oc-nav-links a{
-  font-size:0.7rem;font-weight:500;letter-spacing:0.14em;
+  font-size:0.78rem;font-weight:500;letter-spacing:0.14em;
   text-transform:uppercase;color:rgba(249,245,238,0.5);
   text-decoration:none;transition:color 0.2s;
 }
 .oc-nav-links a:hover{color:var(--gold);}
 .oc-nav-back{
-  font-size:0.7rem;font-weight:600;letter-spacing:0.1em;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.1em;
   text-transform:uppercase;color:var(--ivory);
   background:none;border:1px solid rgba(201,168,76,0.25);
   padding:0.45rem 1rem;border-radius:2px;cursor:pointer;
@@ -754,14 +751,6 @@ section{padding:7rem 4rem;}
   justify-content:center;text-align:center;
   padding:6rem 3rem 5rem;position:relative;overflow:hidden;
 }
-.oc-grid-bg{
-  position:absolute;inset:0;
-  background-image:
-    linear-gradient(rgba(201,168,76,0.035) 1px,transparent 1px),
-    linear-gradient(90deg,rgba(201,168,76,0.035) 1px,transparent 1px);
-  background-size:50px 50px;
-  mask-image:radial-gradient(ellipse 90% 90% at 50% 50%,black 30%,transparent 100%);
-}
 /* Diagonal golden accent lines */
 .oc-hero::after{
   content:'';position:absolute;top:0;right:0;
@@ -769,31 +758,12 @@ section{padding:7rem 4rem;}
   background:linear-gradient(135deg,transparent 50%,rgba(201,168,76,0.03) 50%);
   pointer-events:none;
 }
-.oc-orb{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none;}
-.oc-orb1{
-  width:700px;height:700px;top:-300px;left:50%;
-  background:radial-gradient(circle,rgba(201,168,76,0.08) 0%,transparent 70%);
-  animation:oc-drift1 16s ease-in-out infinite alternate;
-}
-.oc-orb2{
-  width:400px;height:400px;bottom:-100px;right:-100px;
-  background:rgba(22,45,79,0.5);
-  animation:oc-drift2 11s ease-in-out infinite alternate;
-}
-.oc-orb3{
-  width:300px;height:300px;bottom:100px;left:-80px;
-  background:rgba(201,168,76,0.04);
-  animation:oc-drift2 13s ease-in-out infinite alternate-reverse;
-}
-@keyframes oc-drift1{from{transform:translateX(-50%) translateY(0);}to{transform:translateX(-50%) translateY(30px);}}
-@keyframes oc-drift2{from{transform:translate(0,0);}to{transform:translate(20px,25px);}}
-
 .oc-hero-inner{position:relative;z-index:1;max-width:860px;}
 
 /* Hero eyebrow */
 .oc-badge{
   display:inline-flex;align-items:center;gap:0.55rem;
-  font-size:0.7rem;font-weight:600;letter-spacing:0.22em;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.14em;
   text-transform:uppercase;color:var(--gold);
   background:rgba(201,168,76,0.07);
   border:1px solid rgba(201,168,76,0.2);
@@ -809,13 +779,6 @@ section{padding:7rem 4rem;}
   font-weight:300;line-height:1.0;color:var(--ivory);
   letter-spacing:-0.02em;margin-bottom:1.5rem;
 }
-.oc-h1 em{
-  font-style:italic;
-  background:linear-gradient(90deg,var(--gold-dim),var(--gold),var(--gold-light),var(--gold));
-  background-size:300% 100%;
-  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
-  animation:gold-shimmer 4s linear infinite;
-}
 
 /* Hero floating widget */
 .oc-hero-layout{
@@ -829,7 +792,7 @@ section{padding:7rem 4rem;}
 }
 .oc-hero-btns{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:3rem;}
 .oc-btn-gold{
-  font-size:0.75rem;font-weight:700;letter-spacing:0.12em;
+  font-size:0.8rem;font-weight:700;letter-spacing:0.12em;
   text-transform:uppercase;color:#050D18;
   background:var(--gold);text-decoration:none;
   padding:0.9rem 2rem;border-radius:3px;border:none;
@@ -843,9 +806,9 @@ section{padding:7rem 4rem;}
   transform:translateX(-100%);transition:transform 0.5s;
 }
 .oc-btn-gold:hover::after{transform:translateX(100%);}
-.oc-btn-gold:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 10px 32px rgba(201,168,76,0.4);}
+.oc-btn-gold:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,0.4);}
 .oc-btn-outline{
-  font-size:0.75rem;font-weight:500;letter-spacing:0.12em;
+  font-size:0.8rem;font-weight:500;letter-spacing:0.12em;
   text-transform:uppercase;color:var(--gold);
   text-decoration:none;border:1px solid rgba(201,168,76,0.35);
   padding:0.9rem 2rem;border-radius:3px;
@@ -864,19 +827,15 @@ section{padding:7rem 4rem;}
   color:var(--gold);line-height:1;
 }
 .oc-proof-lbl{
-  font-size:0.7rem;font-weight:500;letter-spacing:0.15em;
-  text-transform:uppercase;color:rgba(249,245,238,0.32);margin-top:0.25rem;
+  font-size:0.78rem;font-weight:500;letter-spacing:0.14em;
+  text-transform:uppercase;color:rgba(249,245,238,0.56);margin-top:0.25rem;
 }
 
 /* HERO FLOATING TERMINAL WIDGET */
 .oc-hero-widget{
   position:relative;
 }
-.oc-widget-glow{
-  position:absolute;inset:-20px;
-  background:radial-gradient(ellipse at center,rgba(201,168,76,0.08) 0%,transparent 70%);
-  pointer-events:none;
-}
+
 .oc-widget{
   background:rgba(9,18,30,0.95);
   border:1px solid rgba(201,168,76,0.2);
@@ -893,14 +852,14 @@ section{padding:7rem 4rem;}
 }
 .oc-wb-dot{width:10px;height:10px;border-radius:50%;}
 .oc-wb-title{
-  font-size:0.7rem;letter-spacing:0.12em;
-  color:rgba(249,245,238,0.25);
+  font-size:0.78rem;letter-spacing:0.12em;
+  color:rgba(249,245,238,0.56);
   text-transform:uppercase;font-family:var(--sans);
   font-weight:500;margin-left:0.4rem;
 }
 .oc-wb-live{
   margin-left:auto;display:flex;align-items:center;gap:0.4rem;
-  font-size:0.7rem;font-weight:600;letter-spacing:0.12em;
+  font-size:0.78rem;font-weight:600;letter-spacing:0.12em;
   text-transform:uppercase;color:#6FCF97;
 }
 .oc-wb-live-dot{
@@ -909,14 +868,14 @@ section{padding:7rem 4rem;}
 }
 .oc-widget-body{padding:1.2rem 1.3rem;}
 .oc-wline{
-  font-family:monospace;font-size:0.76rem;line-height:2;
+  font-family:monospace;font-size:0.8rem;line-height:2;
   display:flex;gap:0.6rem;align-items:baseline;
 }
-.oc-wp{color:rgba(201,168,76,0.5);flex-shrink:0;width:10px;}
+.oc-wp{color:rgba(201,168,76,0.85);flex-shrink:0;width:10px;}
 .oc-wt{color:rgba(249,245,238,0.75);}
 .oc-wg{color:#6FCF97;}
 .oc-wgold{color:var(--gold);}
-.oc-wd{color:rgba(249,245,238,0.28);font-size:0.7rem;}
+.oc-wd{color:rgba(249,245,238,0.56);font-size:0.78rem;}
 .oc-wcursor{
   display:inline-block;width:7px;height:12px;
   background:var(--gold);margin-left:2px;
@@ -931,14 +890,14 @@ section{padding:7rem 4rem;}
   flex-wrap:wrap;gap:0.5rem 1.4rem;
 }
 .oc-wf-stat{display:flex;align-items:center;gap:0.4rem;flex-shrink:0;white-space:nowrap;}
-.oc-wf-label{font-size:0.7rem;letter-spacing:0.12em;text-transform:uppercase;color:rgba(249,245,238,0.25);font-weight:500;}
-.oc-wf-val{font-size:0.7rem;font-weight:600;color:var(--gold);font-family:monospace;}
+.oc-wf-label{font-size:0.78rem;letter-spacing:0.12em;text-transform:uppercase;color:rgba(249,245,238,0.56);font-weight:500;}
+.oc-wf-val{font-size:0.78rem;font-weight:600;color:var(--gold);font-family:monospace;}
 
 /* ── SECTIONS ── */
 #openclaw .oc-section{padding:6rem 5rem;max-width:1140px;margin:0 auto;}
 .oc-s-label{display:flex;align-items:center;gap:0.8rem;margin-bottom:0.8rem;}
 .oc-s-label::before{content:'';display:block;width:1.8rem;height:1px;background:var(--gold);}
-.oc-s-label span{font-size:0.7rem;font-weight:600;letter-spacing:0.24em;text-transform:uppercase;color:var(--gold);}
+.oc-s-label span{font-size:0.78rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);}
 .oc-s-title{font-family:var(--serif);font-size:clamp(1.9rem,3.2vw,2.9rem);font-weight:300;line-height:1.15;color:var(--ivory);}
 .oc-s-title em{font-style:italic;color:var(--gold);}
 .oc-s-sub{font-size:0.88rem;font-weight:300;line-height:1.85;color:rgba(249,245,238,0.5);max-width:520px;margin-top:0.9rem;}
@@ -947,8 +906,8 @@ section{padding:7rem 4rem;}
 /* ── LIVE TABLE ── */
 .oc-live-table{width:100%;border-collapse:collapse;margin-top:2.5rem;}
 .oc-live-table th{
-  font-size:0.7rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;
-  color:rgba(201,168,76,0.6);border-bottom:1px solid rgba(201,168,76,0.12);
+  font-size:0.78rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;
+  color:rgba(201,168,76,0.85);border-bottom:1px solid rgba(201,168,76,0.12);
   padding:0.7rem 1rem;text-align:left;
 }
 .oc-live-table td{
@@ -959,12 +918,12 @@ section{padding:7rem 4rem;}
 .oc-live-table tr{transition:background 0.2s;}
 .oc-live-table tr:hover td{background:rgba(201,168,76,0.03);}
 .oc-live-tag{
-  font-size:0.7rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;
+  font-size:0.78rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;
   padding:0.2rem 0.55rem;border-radius:10px;white-space:nowrap;
 }
 .oc-tag-live{color:#6FCF97;background:rgba(111,207,151,0.1);border:1px solid rgba(111,207,151,0.2);}
 .oc-tag-phase{color:var(--gold);background:rgba(201,168,76,0.08);border:1px solid rgba(201,168,76,0.18);}
-.oc-sched{font-size:0.7rem;color:rgba(249,245,238,0.32);font-style:italic;display:block;margin-top:0.12rem;}
+.oc-sched{font-size:0.78rem;color:rgba(249,245,238,0.56);font-style:italic;display:block;margin-top:0.12rem;}
 
 /* ── INVEST BAR ── */
 .oc-invest{
@@ -979,9 +938,9 @@ section{padding:7rem 4rem;}
   content:'';position:absolute;top:0;left:0;right:0;height:1px;
   background:linear-gradient(90deg,transparent,var(--gold),transparent);
 }
-.oc-invest-label{font-size:0.7rem;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:0.2rem;}
+.oc-invest-label{font-size:0.78rem;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:0.2rem;}
 .oc-invest-val{font-family:var(--serif);font-size:2.2rem;font-weight:400;color:var(--ivory);line-height:1;}
-.oc-invest-sub{font-size:0.7rem;font-weight:300;color:rgba(249,245,238,0.38);margin-top:0.18rem;}
+.oc-invest-sub{font-size:0.78rem;font-weight:300;color:rgba(249,245,238,0.56);margin-top:0.18rem;}
 .oc-invest-items{display:flex;gap:2.5rem;flex-wrap:wrap;}
 
 /* ── PROBLEM GRID ── */
@@ -1001,9 +960,8 @@ section{padding:7rem 4rem;}
   background:var(--gold);transition:width 0.4s;
 }
 .oc-prob-card:hover::before{width:100%;}
-.oc-prob-icon{font-size:1.6rem;margin-bottom:0.8rem;filter:grayscale(0.3);}
 .oc-prob-title{font-family:var(--serif);font-size:1.1rem;font-weight:500;color:var(--ivory);margin-bottom:0.5rem;}
-.oc-prob-desc{font-size:0.8rem;font-weight:300;line-height:1.78;color:rgba(249,245,238,0.52);}
+.oc-prob-desc{font-size:0.9rem;font-weight:400;line-height:1.78;color:rgba(249,245,238,0.72);}
 
 /* ── HOW IT WORKS ── */
 .oc-how-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;margin-top:2.5rem;}
@@ -1026,14 +984,14 @@ section{padding:7rem 4rem;}
 .oc-terminal{background:rgba(5,12,22,0.98);border:1px solid rgba(201,168,76,0.18);border-radius:10px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,0.4);}
 .oc-term-bar2{background:rgba(255,255,255,0.03);border-bottom:1px solid rgba(255,255,255,0.05);padding:0.65rem 0.9rem;display:flex;align-items:center;gap:0.4rem;}
 .oc-tbar-dot{width:9px;height:9px;border-radius:50%;}
-.oc-tbar-title{font-size:0.7rem;letter-spacing:0.14em;color:rgba(249,245,238,0.22);text-transform:uppercase;font-family:var(--sans);font-weight:500;margin-left:0.5rem;}
+.oc-tbar-title{font-size:0.78rem;letter-spacing:0.14em;color:rgba(249,245,238,0.56);text-transform:uppercase;font-family:var(--sans);font-weight:500;margin-left:0.5rem;}
 .oc-tbody{padding:1.3rem 1.2rem;}
-.oc-tline{font-family:monospace;font-size:0.76rem;line-height:1.9;display:flex;gap:0.7rem;}
-.oc-tline .tp{color:rgba(201,168,76,0.45);flex-shrink:0;}
+.oc-tline{font-family:monospace;font-size:0.8rem;line-height:1.9;display:flex;gap:0.7rem;}
+.oc-tline .tp{color:rgba(201,168,76,0.85);flex-shrink:0;}
 .oc-tline .tc{color:rgba(249,245,238,0.8);}
 .oc-tline .tg{color:#6FCF97;}
 .oc-tline .tgold{color:var(--gold);}
-.oc-tline .tdim{color:rgba(249,245,238,0.25);font-size:0.7rem;}
+.oc-tline .tdim{color:rgba(249,245,238,0.56);font-size:0.78rem;}
 .oc-cursor2{display:inline-block;width:7px;height:12px;background:var(--gold);margin-left:2px;animation:blink-cur 1s infinite;vertical-align:middle;}
 
 /* ── CAPABILITIES GRID ── */
@@ -1050,16 +1008,8 @@ section{padding:7rem 4rem;}
 .oc-feat::before{content:'';position:absolute;top:0;left:0;width:0;height:2px;background:var(--gold);transition:width 0.4s;}
 .oc-feat:hover::before{width:100%;}
 .oc-feat:hover{background:rgba(12,22,38,0.9);}
-.oc-feat-icon{
-  width:40px;height:40px;border-radius:8px;
-  background:rgba(201,168,76,0.08);border:1px solid rgba(201,168,76,0.15);
-  display:flex;align-items:center;justify-content:center;
-  font-size:1rem;margin-bottom:1rem;
-  transition:background 0.3s,border-color 0.3s;
-}
-.oc-feat:hover .oc-feat-icon{background:rgba(201,168,76,0.14);border-color:rgba(201,168,76,0.3);}
 .oc-feat-title{font-family:var(--serif);font-size:1.05rem;font-weight:500;color:var(--ivory);margin-bottom:0.45rem;}
-.oc-feat-desc{font-size:0.78rem;font-weight:300;line-height:1.75;color:rgba(249,245,238,0.5);}
+.oc-feat-desc{font-size:0.9rem;font-weight:400;line-height:1.75;color:rgba(249,245,238,0.72);}
 
 /* ── CASE STUDY ── */
 .oc-case{
@@ -1073,7 +1023,7 @@ section{padding:7rem 4rem;}
   content:'';position:absolute;top:0;left:0;right:0;height:1px;
   background:linear-gradient(90deg,transparent,rgba(201,168,76,0.3),transparent);
 }
-.oc-case-lbl{font-size:0.7rem;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:0.4rem;}
+.oc-case-lbl{font-size:0.78rem;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:0.4rem;}
 .oc-case-name{font-family:var(--serif);font-size:1.8rem;font-weight:400;color:var(--ivory);margin-bottom:0.7rem;}
 .oc-case-desc{font-size:0.86rem;font-weight:300;line-height:1.85;color:rgba(249,245,238,0.55);margin-bottom:1.5rem;}
 .oc-case-pts{list-style:none;display:flex;flex-direction:column;gap:0.6rem;}
@@ -1086,11 +1036,11 @@ section{padding:7rem 4rem;}
   border-radius:0 6px 6px 0;padding:1.6rem;margin-bottom:1.5rem;
 }
 .oc-quote-text{font-family:var(--serif);font-size:1.2rem;font-weight:400;font-style:italic;color:var(--ivory);line-height:1.5;margin-bottom:0.7rem;}
-.oc-quote-auth{font-size:0.7rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);}
+.oc-quote-auth{font-size:0.78rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);}
 .oc-case-metrics{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(201,168,76,0.08);border-radius:4px;overflow:hidden;}
 .oc-cm{background:rgba(10,18,30,0.8);padding:1.2rem;text-align:center;}
 .oc-cm-val{font-family:var(--serif);font-size:1.9rem;font-weight:400;color:var(--gold);line-height:1;}
-.oc-cm-lbl{font-size:0.7rem;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:rgba(249,245,238,0.3);margin-top:0.25rem;}
+.oc-cm-lbl{font-size:0.78rem;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:rgba(249,245,238,0.56);margin-top:0.25rem;}
 
 /* ── CERT ── */
 .oc-cert{
@@ -1101,17 +1051,17 @@ section{padding:7rem 4rem;}
 .oc-cert::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);}
 .oc-cert-header{display:flex;align-items:flex-start;justify-content:space-between;gap:2rem;margin-bottom:2rem;flex-wrap:wrap;}
 .oc-cert-title{font-family:var(--serif);font-size:1.6rem;font-weight:400;color:var(--ivory);margin-bottom:0.3rem;}
-.oc-cert-sub{font-size:0.7rem;font-weight:400;letter-spacing:0.1em;color:var(--gold);text-transform:uppercase;}
+.oc-cert-sub{font-size:0.78rem;font-weight:400;letter-spacing:0.1em;color:var(--gold);text-transform:uppercase;}
 .oc-cert-stamp{
   text-align:center;flex-shrink:0;
   background:rgba(111,207,151,0.07);border:1px solid rgba(111,207,151,0.18);
   border-radius:8px;padding:1rem 1.5rem;
 }
 .oc-cert-stamp-num{font-family:var(--serif);font-size:2.2rem;font-weight:400;color:#6FCF97;line-height:1;}
-.oc-cert-stamp-lbl{font-size:0.7rem;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:rgba(111,207,151,0.55);margin-top:0.2rem;}
+.oc-cert-stamp-lbl{font-size:0.78rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:rgba(111,207,151,0.85);margin-top:0.2rem;}
 .oc-cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(201,168,76,0.08);border-radius:4px;overflow:hidden;}
 .oc-cert-item{background:rgba(8,17,31,0.9);padding:0.9rem 1.1rem;}
-.oc-cert-item-lbl{font-size:0.7rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:rgba(201,168,76,0.6);margin-bottom:0.22rem;}
+.oc-cert-item-lbl{font-size:0.78rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:rgba(201,168,76,0.85);margin-bottom:0.22rem;}
 .oc-cert-item-val{font-size:0.8rem;font-weight:400;color:rgba(249,245,238,0.75);}
 
 /* ── INFRA ── */
@@ -1120,21 +1070,21 @@ section{padding:7rem 4rem;}
   background:rgba(5,12,22,0.9);border:1px solid rgba(201,168,76,0.1);
   border-radius:6px;padding:1.4rem;transition:border-color 0.25s,background 0.25s;
 }
-.oc-infra-card:hover{border-color:rgba(201,168,76,0.28);background:rgba(10,20,35,0.95);}
-.oc-infra-lbl{font-size:0.7rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:rgba(201,168,76,0.6);margin-bottom:0.5rem;}
-.oc-infra-val{font-family:monospace;font-size:0.76rem;color:rgba(249,245,238,0.7);line-height:1.65;}
+.oc-infra-card:hover{border-color:rgba(201,168,76,0.85);background:rgba(10,20,35,0.95);}
+.oc-infra-lbl{font-size:0.78rem;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:rgba(201,168,76,0.85);margin-bottom:0.5rem;}
+.oc-infra-val{font-family:monospace;font-size:0.8rem;color:rgba(249,245,238,0.7);line-height:1.65;}
 .oc-infra-val span{color:#6FCF97;}
 .oc-sec-grid{display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:1.5rem;}
 .oc-sec-badge{
   display:flex;align-items:center;gap:0.4rem;
-  font-size:0.7rem;font-weight:500;
+  font-size:0.78rem;font-weight:500;
   color:rgba(249,245,238,0.55);
   background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);
   padding:0.35rem 0.8rem;border-radius:2px;
   transition:border-color 0.2s,color 0.2s;
 }
-.oc-sec-badge:hover{border-color:rgba(201,168,76,0.25);color:rgba(249,245,238,0.8);}
-.oc-sec-badge::before{content:'🔒';font-size:0.7rem;}
+.oc-sec-badge:hover{border-color:rgba(201,168,76,0.85);color:rgba(249,245,238,0.8);}
+
 
 /* ── PHASE CARDS ── */
 .oc-phases-grid{
@@ -1149,14 +1099,14 @@ section{padding:7rem 4rem;}
 .oc-phase-card:hover{background:rgba(12,22,38,0.95);}
 .oc-phase-card::before{content:'';position:absolute;top:0;left:0;width:0;height:2px;background:var(--gold);transition:width 0.4s;}
 .oc-phase-card:hover::before{width:100%;}
-.oc-phase-badge{font-size:0.7rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;padding:0.2rem 0.6rem;border-radius:10px;margin-bottom:0.8rem;display:inline-block;}
+.oc-phase-badge{font-size:0.78rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;padding:0.2rem 0.6rem;border-radius:10px;margin-bottom:0.8rem;display:inline-block;}
 .oc-ph-high{color:#F2C94C;background:rgba(242,201,76,0.08);border:1px solid rgba(242,201,76,0.22);}
 .oc-ph-med{color:#56CCF2;background:rgba(86,204,242,0.07);border:1px solid rgba(86,204,242,0.18);}
-.oc-ph-low{color:rgba(249,245,238,0.38);background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);}
-.oc-phase-id{font-size:0.7rem;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold);margin-bottom:0.4rem;}
+.oc-ph-low{color:rgba(249,245,238,0.56);background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);}
+.oc-phase-id{font-size:0.78rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:0.4rem;}
 .oc-phase-name{font-family:var(--serif);font-size:1rem;font-weight:500;color:var(--ivory);margin-bottom:0.5rem;line-height:1.25;}
-.oc-phase-desc{font-size:0.75rem;font-weight:300;line-height:1.72;color:rgba(249,245,238,0.48);}
-.oc-phase-price{margin-top:0.9rem;font-size:0.7rem;font-weight:600;color:var(--gold);letter-spacing:0.04em;}
+.oc-phase-desc{font-size:0.9rem;font-weight:400;line-height:1.72;color:rgba(249,245,238,0.72);}
+.oc-phase-price{margin-top:0.9rem;font-size:0.78rem;font-weight:600;color:var(--gold);letter-spacing:0.04em;}
 
 /* ── FAQ ── */
 .oc-faq{display:flex;flex-direction:column;max-width:740px;}
@@ -1193,10 +1143,10 @@ section{padding:7rem 4rem;}
 .oc-perks{display:flex;flex-wrap:wrap;gap:0.7rem;justify-content:center;margin-bottom:2.2rem;position:relative;z-index:1;}
 .oc-perk{
   display:flex;align-items:center;gap:0.45rem;
-  font-size:0.76rem;font-weight:400;color:rgba(249,245,238,0.58);
+  font-size:0.8rem;font-weight:400;color:rgba(249,245,238,0.58);
 }
 .oc-perk::before{
-  content:'✓';font-size:0.7rem;color:#6FCF97;
+  content:'✓';font-size:0.78rem;color:#6FCF97;
   width:16px;height:16px;border-radius:50%;
   background:rgba(111,207,151,0.1);border:1px solid rgba(111,207,151,0.22);
   display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;
@@ -1215,14 +1165,14 @@ section{padding:7rem 4rem;}
   transform:translateX(-100%);transition:transform 0.5s;
 }
 .oc-book-btn:hover::after{transform:translateX(100%);}
-.oc-book-btn:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 14px 44px rgba(201,168,76,0.38);}
-.oc-cta-note{font-size:0.7rem;font-weight:300;color:rgba(249,245,238,0.3);margin-top:1rem;position:relative;z-index:1;}
+.oc-book-btn:hover{background:var(--gold-light);transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,0.4);}
+.oc-cta-note{font-size:0.78rem;font-weight:300;color:rgba(249,245,238,0.56);margin-top:1rem;position:relative;z-index:1;}
 
 /* ── BACK BUTTON ── */
 .oc-back{
   display:inline-flex;align-items:center;gap:0.5rem;
-  font-size:0.7rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;
-  color:rgba(201,168,76,0.6);background:none;border:1px solid rgba(201,168,76,0.18);
+  font-size:0.78rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;
+  color:rgba(201,168,76,0.85);background:none;border:1px solid rgba(201,168,76,0.18);
   padding:0.55rem 1.1rem;border-radius:2px;cursor:pointer;
   font-family:var(--sans);transition:all 0.25s;
 }
@@ -1236,7 +1186,7 @@ section{padding:7rem 4rem;}
 .oc-term-bar{background:rgba(255,255,255,0.04);border-bottom:1px solid rgba(255,255,255,0.06);padding:0.45rem 0.8rem;display:flex;align-items:center;gap:0.4rem;}
 .oc-dot{width:8px;height:8px;border-radius:50%;}
 .oc-term-body{padding:0.9rem 1rem;}
-.oc-line{font-family:monospace;font-size:0.75rem;line-height:1.85;color:rgba(249,245,238,0.7);display:flex;gap:0.6rem;}
+.oc-line{font-family:monospace;font-size:0.8rem;line-height:1.85;color:rgba(249,245,238,0.7);display:flex;gap:0.6rem;}
 .oc-line .oc-ok{color:#6FCF97;}
 .oc-line .oc-gold{color:var(--gold);}
 .oc-line .oc-dim{color:rgba(249,245,238,0.55);}
@@ -1258,72 +1208,19 @@ section{padding:7rem 4rem;}
 }
 
 /* ── TYPEWRITER ── */
-.typewriter-wrap{display:inline-block;position:relative;}
-.typewriter-cursor{
-  display:inline-block;width:3px;height:0.85em;
-  background:var(--gold);margin-left:3px;
-  vertical-align:middle;border-radius:1px;
-  animation:tw-blink 0.9s infinite;
-}
-@keyframes tw-blink{0%,49%{opacity:1;}50%,100%{opacity:0;}}
 
 /* ── COUNTER NUMBERS ── */
-.count-num{display:inline-block;transition:all 0.1s;}
 
 /* ── MAGNETIC BUTTON ── */
-.magnetic{display:inline-block;transition:transform 0.15s ease;}
 
 /* ── TILT CARD ── */
-.tilt-card{
-  transform-style:preserve-3d;
-  transition:transform 0.08s linear, box-shadow 0.3s;
-  will-change:transform;
-}
-.tilt-card:hover{
-  box-shadow:0 20px 60px rgba(201,168,76,0.12);
-}
 
 /* ── SKILL TAG STAGGER (handled by anime.js) ── */
 .skill-tag{transition:none;} /* anime handles this */
 
 /* ── HERO TITLE HIGHLIGHT SHIMMER ── */
-.hero-name em{
-  background:linear-gradient(90deg,var(--gold-dim),var(--gold),var(--gold-light),var(--gold));
-  background-size:300% 100%;
-  -webkit-background-clip:text;
-  -webkit-text-fill-color:transparent;
-  background-clip:text;
-  animation:gold-shimmer 4s linear infinite;
-}
-@keyframes gold-shimmer{
-  0%{background-position:100% 0;}
-  100%{background-position:-100% 0;}
-}
 
 /* ── SCROLL PROGRESS RING (side indicator) ── */
-.progress-ring{
-  position:fixed;right:1.5rem;bottom:2rem;
-  width:44px;height:44px;z-index:400;
-  cursor:pointer;opacity:0;transition:opacity 0.3s;
-}
-.progress-ring.show{opacity:1;}
-.progress-ring svg{transform:rotate(-90deg);}
-.progress-ring circle{
-  fill:none;stroke:rgba(201,168,76,0.15);stroke-width:2;
-}
-.progress-ring .ring-progress{
-  stroke:var(--gold);stroke-width:2;
-  stroke-linecap:round;
-  stroke-dasharray:126;
-  stroke-dashoffset:126;
-  transition:stroke-dashoffset 0.1s;
-}
-.ring-label{
-  position:absolute;inset:0;display:flex;
-  align-items:center;justify-content:center;
-  font-size:0.7rem;font-weight:600;
-  color:var(--gold-ink);letter-spacing:0.05em;
-}
 
 /* ── SPLIT TEXT HERO ── */
 .split-char{
@@ -1368,33 +1265,6 @@ section{padding:7rem 4rem;}
 }
 
 /* ── FLOATING HIRE ME (appears after scroll) ── */
-.hire-float{
-  position:fixed;bottom:2rem;left:50%;transform:translateX(-50%) translateY(20px);
-  z-index:400;opacity:0;pointer-events:none;
-  transition:all 0.4s cubic-bezier(.34,1.56,.64,1);
-}
-.hire-float.show{opacity:1;transform:translateX(-50%) translateY(0);pointer-events:all;}
-.hire-float-btn{
-  display:flex;align-items:center;gap:0.6rem;
-  background:var(--navy);color:var(--ivory);
-  font-size:0.7rem;font-weight:600;letter-spacing:0.14em;
-  text-transform:uppercase;font-family:var(--sans);
-  border:1px solid rgba(201,168,76,0.35);
-  cursor:pointer;border-radius:30px;
-  padding:0.75rem 1.8rem;text-decoration:none;
-  box-shadow:0 8px 30px rgba(13,27,46,0.4);
-  backdrop-filter:blur(12px);
-  transition:all 0.25s;
-}
-.hire-float-btn:hover{
-  background:var(--gold);color:var(--navy);
-  border-color:var(--gold);
-  box-shadow:0 12px 40px rgba(201,168,76,0.35);
-}
-.hire-float-dot{
-  width:6px;height:6px;border-radius:50%;background:#6FCF97;
-  animation:pulse-dot 2s infinite;
-}
 
 /* ── PROJECT CARD IMAGE LINE (top gradient) ── */
 .proj-card::before{
@@ -1425,10 +1295,10 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
 .nav-cta{white-space:nowrap;}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto;}
-  .particle,.photo-frame-border,.cursor-glow{animation:none;display:none;}
+  .photo-frame-border{animation:none;display:none;}
   .hero-eyebrow,.hero-name,.hero-title,.hero-desc,.hero-actions,.hero-right{animation:none;opacity:1;transform:none;}
   .reveal{opacity:1;transform:none;transition:none;}
-  *,*::before,*::after{transition-duration:0.01ms !important;}
+  *,*::before,*::after{animation:none !important;transition-duration:0.01ms !important;}
 }
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
@@ -1437,33 +1307,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
 <a class="skip-link" href="#main">Skip to content</a>
 
 
-<div class="progress-ring" id="progressRing">
-  <svg width="44" height="44" viewBox="0 0 44 44">
-    <circle cx="22" cy="22" r="20"/>
-    <circle class="ring-progress" id="ringProgress" cx="22" cy="22" r="20"/>
-  </svg>
-  <div class="ring-label" id="ringLabel">0%</div>
-</div>
-
-<div class="hire-float" id="hireFloat">
-  <a href="mailto:danish.ahmed.1623@gmail.com" class="hire-float-btn">
-    <span class="hire-float-dot"></span>
-    Available for Work, Let's Talk
-  </a>
-</div>
-
-<div class="cursor-glow" id="cursorGlow"></div>
 <div id="progress"></div>
-
-<!-- SCROLL INDICATOR -->
-<aside class="scroll-indicator" id="scrollIndicator">
-  <div class="scroll-dot active" data-target="home"></div>
-  <div class="scroll-dot" data-target="skills"></div>
-  <div class="scroll-dot" data-target="experience"></div>
-  <div class="scroll-dot" data-target="projects"></div>
-  <div class="scroll-dot" data-target="about"></div>
-  <div class="scroll-dot" data-target="contact"></div>
-</aside>
 
 <!-- NAV -->
 <header>
@@ -1488,14 +1332,13 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
 <main id="main">
 <section class="hero" id="home">
   <div class="hero-bg"></div>
-  <div class="hero-particles" id="particles"></div>
 
   <div class="hero-left">
     <div class="hero-eyebrow">
       <span>Full-Stack · AI · LLM Systems</span>
     </div>
     <h1 class="hero-name">Danish<br><em>Ahmed</em></h1>
-    <p class="hero-title"><span id="typewriterTarget"></span><span class="typewriter-cursor"></span></p>
+    <p class="hero-title">Full-Stack &amp; AI Systems Engineer</p>
     <p class="hero-desc">
       I ship production software end to end, from database schema and security model
       to containerised deployment and a passing test suite: a live e-commerce platform,
@@ -1616,12 +1459,32 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
       <div class="section-label"><span>Career</span></div>
       <h2 class="section-title">Professional <em>Experience</em></h2>
     </div>
-    <p class="exp-intro reveal">From LLM evaluation at Turing to architecting production AI agents for European e-commerce, every role sharpened my ability to build systems that work at scale, in the real world.</p>
+    <p class="exp-intro reveal">From LLM evaluation at Turing to building AI agents for European e-commerce, each role taught me something I now use when shipping software.</p>
   </div>
 
   <div class="timeline">
 
     <!-- Barakah Abaya -->
+    <div class="t-item reveal">
+      <div class="t-date">
+        <div class="t-date-range">Aug 2026</div>
+        <div class="t-date-co">Storybook Homes NJ</div>
+      </div>
+      <div class="t-spine"><div class="t-dot"></div><div class="t-line"></div></div>
+      <div class="t-content">
+        <div class="t-role">Web Developer (Freelance)</div>
+        <div class="t-company">Storybook Homes NJ · Remote</div>
+        <div class="t-meta"><a class="live-link" href="https://storybookhomesnj.com" target="_blank" rel="noopener">storybookhomesnj.com</a></div>
+        <ul class="t-bullets">
+          <li>Built the marketing site for a New Jersey custom home builder: builder profile, project gallery and portfolio listings.</li>
+        </ul>
+        <div class="t-stack">
+          <span class="t-stack-tag">WordPress</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- AKU Data Analyst -->
     <div class="t-item reveal">
       <div class="t-date">
         <div class="t-date-range">Jul 2026<br>Present</div>
@@ -1631,11 +1494,11 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
       <div class="t-content">
         <div class="t-role">Full-Stack Developer (Freelance)</div>
         <div class="t-company">Barakah Abaya · Self-Employed</div>
-        <div class="t-meta">Karachi, Pakistan · barakahabaya.com</div>
+        <div class="t-meta">Karachi, Pakistan · <a class="live-link" href="https://barakahabaya.com" target="_blank" rel="noopener">barakahabaya.com</a></div>
         <ul class="t-bullets">
           <li>Sole engineer on a production e-commerce platform: content model, storefront, checkout, admin panel, blog and a dual taxonomy of categories and curated collections.</li>
           <li>Security-first checkout (server-side price recomputation, hashed OTP, timing-safe webhook verification, rate limiting, RBAC); a security audit with 31 verified fixes and 9 false positives rejected.</li>
-          <li>56 Playwright end-to-end tests and 245 Vitest tests; eight environment-gated integrations and seven authored n8n order-lifecycle workflows. Payment and courier go-live pending merchant onboarding.</li>
+          <li>63 Playwright end-to-end tests and 319 Vitest tests (240 unit, 79 integration); eight environment-gated integrations and seven authored n8n order-lifecycle workflows. Payment and courier go-live pending merchant onboarding.</li>
         </ul>
         <div class="t-stack">
           <span class="t-stack-tag">Next.js 16</span><span class="t-stack-tag">React 19</span>
@@ -1653,13 +1516,13 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
       </div>
       <div class="t-spine"><div class="t-dot"></div><div class="t-line"></div></div>
       <div class="t-content">
-        <div class="t-role">Web Developer &amp; Data Engineer (Contract)</div>
+        <div class="t-role">Contract Software Engineer</div>
         <div class="t-company">Self-Employed · Ongoing Maintenance</div>
-        <div class="t-meta">Client: US travel-guide publisher · Remote</div>
+        <div class="t-meta">Client: US travel-guide publisher · Remote · <a class="live-link" href="https://steviejtravel.com" target="_blank" rel="noopener">steviejtravel.com</a></div>
         <ul class="t-bullets">
           <li>Built a WordPress / WooCommerce storefront for the full guide catalogue: AJAX filtering and live search, six retailer buy-links per guide, and a three-state crowdfunding hub the client switches from an admin bar.</li>
-          <li>Engineered a retailer-link pipeline across 5+ storefronts: scraped 409 Google Play titles with a fuzzy-matching engine, matched 304 PublishDrive titles with an audit log, reconciled ~230 uncatalogued titles and audited 198 IngramSpark titles.</li>
-          <li>Built an OCR cover-QA system over ~900 cover images (title-vs-filename mismatch, letterbox and aspect detection, best-source mapping).</li>
+          <li>Engineered a retailer-link pipeline across 5+ storefronts: scraping, a fuzzy-matching engine, audit logs and reconciliation of uncatalogued titles.</li>
+          <li>Built an OCR cover-QA system over hundreds of cover images (title-vs-filename mismatch, letterbox and aspect detection, best-source mapping).</li>
           <li>Architected and deployed <strong>OpenClaw</strong>, a 24/7 AI publishing assistant on a hardened Hetzner VPS (Ubuntu 24.04) in Docker, integrating Anthropic Claude API with a Telegram bot; delivered all 27 Phase 1 deliverables in 3 days vs. a 2-week estimate.</li>
           <li>Hardened the server end-to-end: Tailscale private networking, SSH key-only auth, UFW firewall, Fail2ban brute-force protection, non-root Docker user, zero credentials stored in config files.</li>
           <li>Built Phase 2, 13 production features: Gmail + IONOS email read/reply via Telegram, voice-to-draft (OpenAI Whisper), OneDrive integration, catalogue intelligence over the full guide catalogue, royalty monitoring across multiple platforms, weekly trend reports, and daily morning briefings.</li>
@@ -1741,29 +1604,27 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
       </div>
     </div>
 
-    <!-- Freelance Web Dev -->
+    <!-- Whiteweld -->
     <div class="t-item reveal">
       <div class="t-date">
-        <div class="t-date-range">Jul 2025<br>Present</div>
-        <div class="t-date-co">Self-Employed</div>
+        <div class="t-date-range">Jul 2025<br>Aug 2025</div>
+        <div class="t-date-co">Whiteweld</div>
       </div>
       <div class="t-spine"><div class="t-dot"></div><div class="t-line"></div></div>
       <div class="t-content">
-        <div class="t-role">Freelance Web Developer</div>
-        <div class="t-company">Self-Employed · Remote</div>
-        <div class="t-meta">Client projects, production websites</div>
+        <div class="t-role">Web Developer</div>
+        <div class="t-company">Whiteweld &amp; Company / Whiteweld Foundation · Remote</div>
+        <div class="t-meta"><a class="live-link" href="https://wbbre.com" target="_blank" rel="noopener">wbbre.com</a> · <a class="live-link" href="https://whiteweldfoundation.org" target="_blank" rel="noopener">whiteweldfoundation.org</a></div>
         <ul class="t-bullets">
-          <li>Developed and deployed production client websites (wbbre.com and whiteweldfoundation.org in 2025, with interface design by a designer; storybookhomesnj.com in August 2026), fully responsive and live.</li>
-          <li>Building AI-integrated WordPress e-commerce sites for family businesses transitioning from physical to online retail.</li>
+          <li>Built both live sites (investment firm and child-welfare foundation): development by me, interface design by a designer.</li>
         </ul>
         <div class="t-stack">
           <span class="t-stack-tag">HTML/CSS</span><span class="t-stack-tag">JavaScript</span>
-          <span class="t-stack-tag">WordPress</span>
         </div>
       </div>
     </div>
 
-    <!-- AKU Data Analyst -->
+    <!-- Storybook Homes -->
     <div class="t-item reveal">
       <div class="t-date">
         <div class="t-date-range">Jul 2024<br>Aug 2024</div>
@@ -1775,7 +1636,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
         <div class="t-company">Aga Khan University · IDAR Department</div>
         <div class="t-meta">Karachi, Pakistan</div>
         <ul class="t-bullets">
-          <li>Documented 9 institutional Power BI dashboards (SCCAF, Teaching Allocation Model, Teaching &amp; Learning, Strategic Plan Monitoring, MBBS Curriculum Mapping, QTL_net Surveys, Alumni Survey 2023, Student Evaluation of Teaching, Pipeline of Student Journey).</li>
+          <li>Documented 8 institutional Power BI dashboards (SCCAF, Teaching Allocation Model, Teaching &amp; Learning, Strategic Plan Monitoring, MBBS Curriculum Mapping, QTL_net Surveys, Alumni Survey 2023, Student Evaluation of Teaching).</li>
           <li>Wrote user guides and technical documentation covering Power Query, DAX and data-model logic for each dashboard.</li>
           <li>Produced a narrated tutorial video for the Student Evaluation of Teaching dashboard and presented the documentation to the Director of IDAR (27 Aug 2024).</li>
         </ul>
@@ -1877,7 +1738,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
             <div class="oc-dot" style="background:#FF5F56;"></div>
             <div class="oc-dot" style="background:#FFBD2E;margin-left:3px;"></div>
             <div class="oc-dot" style="background:#27C93F;margin-left:3px;"></div>
-            <span style="font-size:0.7rem;letter-spacing:0.12em;color:rgba(249,245,238,0.55);margin-left:0.5rem;text-transform:uppercase;font-family:var(--sans);">openclaw · live</span>
+            <span style="font-size:0.78rem;letter-spacing:0.12em;color:rgba(249,245,238,0.55);margin-left:0.5rem;text-transform:uppercase;font-family:var(--sans);">openclaw · live</span>
           </div>
           <div class="oc-term-body">
             <div class="oc-line"><span class="oc-ok">✓</span><span>Email monitor: active, 3 replies drafted</span></div>
@@ -1919,7 +1780,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
 
     <!-- Sharpen-AI e-commerce client -->
     <div class="proj-card small reveal reveal-delay-2">
-      <h3 class="proj-name">WhatsApp AI Agent — E-Commerce Client</h3>
+      <h3 class="proj-name">WhatsApp AI Agent for an E-Commerce Client</h3>
       <p class="proj-sub">Production E-Commerce Automation · Latvia</p>
       <p class="proj-desc">
         End-to-end WhatsApp AI agent for a Latvian e-commerce brand. Automates lead qualification,
@@ -1941,6 +1802,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
         TTS playback, and mobile-first UI. Vanilla JavaScript on Vercel; Urdu, English, Hindi and Arabic,
         with a multi-API translation fallback and an optional OpenAI step. A working prototype, not a clinically validated device.
       </p>
+      <p class="proj-links"><a class="live-link" href="https://healthcare-translator-swart.vercel.app" target="_blank" rel="noopener">Live demo</a><a class="live-link" href="https://github.com/Danish-Ahmed-Head/healthcare-translator" target="_blank" rel="noopener">Code</a></p>
       <div class="proj-tech">
         <span>JavaScript</span><span>Web Speech API</span>
         <span>OpenAI API (optional)</span><span>Vercel</span>
@@ -1957,6 +1819,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
         Ridge Regression achieved RMSE 9.14, R² 0.741. Live Streamlit dashboard with SHAP interpretability
         and 72-hour forecasts.
       </p>
+      <p class="proj-links"><a class="live-link" href="https://aqi-predictor-aewykmqnvacleujd4kzero.streamlit.app/" target="_blank" rel="noopener">Live dashboard</a><a class="live-link" href="https://github.com/Danish-Ahmed-Head/aqi-predictor" target="_blank" rel="noopener">Code</a></p>
       <div class="proj-tech">
         <span>scikit-learn</span><span>Hopsworks</span>
         <span>GitHub Actions</span><span>SHAP</span>
@@ -1970,9 +1833,10 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
       <p class="proj-sub">Production Next.js / Payload CMS Storefront</p>
       <p class="proj-desc">
         Solo-built on Next.js 16, React 19 and PostgreSQL: hardened checkout, eight integrations,
-        a security audit with 31 verified fixes, and 56 Playwright plus 245 Vitest tests.
-        Live at barakahabaya.com; payment and courier go-live pending merchant onboarding.
+        a security audit with 31 verified fixes, and 63 Playwright plus 319 Vitest tests.
+        Payment and courier go-live pending merchant onboarding.
       </p>
+      <p class="proj-links"><a class="live-link" href="https://barakahabaya.com" target="_blank" rel="noopener">Live site</a></p>
       <div class="proj-tech">
         <span>Next.js</span><span>TypeScript</span><span>Payload CMS</span>
         <span>PostgreSQL</span><span>n8n</span><span>Playwright</span>
@@ -2007,6 +1871,35 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
       </div>
     </div>
 
+    <!-- Trip Split -->
+    <div class="proj-card small reveal reveal-delay-1">
+      <h3 class="proj-name">Trip Split, Shared-Expense Web App</h3>
+      <p class="proj-sub">Free-Tier PWA · 2026</p>
+      <p class="proj-desc">
+        Used by a 7-person group to track 85 expenses: unequal splits, receipt photos, repeating expenses and
+        two-step settlements only the creditor can confirm, enforced in Firestore Security Rules with
+        emulator-based rule tests. 47 unit tests and CI on every push.
+      </p>
+      <p class="proj-links"><a class="live-link" href="https://danish-ahmed-head.github.io/trip-split/" target="_blank" rel="noopener">Live app</a><a class="live-link" href="https://github.com/Danish-Ahmed-Head/trip-split" target="_blank" rel="noopener">Code</a></p>
+      <div class="proj-tech">
+        <span>Firebase Auth</span><span>Firestore Rules</span><span>JavaScript</span><span>GitHub Actions</span>
+      </div>
+    </div>
+
+    <!-- Ajaia Docs -->
+    <div class="proj-card small reveal reveal-delay-2">
+      <h3 class="proj-name">Ajaia Docs, Collaborative Editor</h3>
+      <p class="proj-sub">Full-Stack Assessment Build · Tiptap, Express, Postgres</p>
+      <p class="proj-desc">
+        A lightweight collaborative document editor: rich text, file import, sharing as editors or viewers,
+        presence, and version rollback. Built as one focused, tested product slice for a full-stack assessment.
+      </p>
+      <p class="proj-links"><a class="live-link" href="https://ajaia-docs-three-pi.vercel.app" target="_blank" rel="noopener">Live demo</a><a class="live-link" href="https://github.com/Danish-Ahmed-Head/ajaia-docs" target="_blank" rel="noopener">Code</a></p>
+      <div class="proj-tech">
+        <span>Tiptap</span><span>Express 5</span><span>PostgreSQL</span><span>Vercel</span>
+      </div>
+    </div>
+
     <!-- DataRaasta -->
     <div class="proj-card small reveal reveal-delay-2" style="grid-column:1/-1">
       <h3 class="proj-name">DataRaasta, Private File Sharing on Google Drive</h3>
@@ -2035,9 +1928,9 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
   <div class="about-grid">
     <div>
       <div class="about-text reveal">
-        <p>I'm a full-stack and AI systems engineer from Karachi with a focus on building <strong>real, production-grade AI systems</strong>, not just prototypes. My work spans LLM orchestration, ML pipelines, data analytics, and backend integration.</p>
-        <p>What sets me apart is an engineer's pragmatism combined with a researcher's curiosity. I've shipped AI products for <strong>Latvian e-commerce</strong>, a <strong>US publishing house</strong>, and <strong>university departments</strong>, each with different constraints, each demanding a tailored solution.</p>
-        <p>I studied Computer Science at KIET (coursework completed Fall 2025) and work in <strong>English</strong> and Urdu, with German in progress. I'm open to international opportunities globally and welcome visa sponsorship.</p>
+        <p>I'm a full-stack and AI systems engineer from Karachi who builds <strong>AI systems that run in production</strong>. My work spans LLM orchestration, ML pipelines, data analytics, and backend integration.</p>
+        <p>I've shipped AI products for <strong>Latvian e-commerce</strong>, a <strong>US publishing house</strong>, and <strong>university departments</strong>. Each had different constraints, so each needed its own solution.</p>
+        <p>I hold a B.S. in Computer Science from KIET (awarded February 2026) and work in <strong>English</strong> and Urdu, with German in progress. I'm open to international opportunities globally and welcome visa sponsorship.</p>
       </div>
       <div class="about-highlights reveal">
         <div class="hl"><div class="hl-val">27</div><div class="hl-lbl">Deliverables in 3 Days</div></div>
@@ -2051,7 +1944,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
         <div class="edu-item">
           <div class="edu-degree">B.S. Computer Science</div>
           <div class="edu-school">Karachi Institute of Economics & Technology (KIET) · Sep 2021 – Fall 2025</div>
-          <div class="edu-cgpa">Coursework completed Fall 2025 · Top 5 FYP Showcase 2025</div>
+          <div class="edu-cgpa">Degree awarded Feb 2026 · Top 5 FYP Showcase 2025</div>
         </div>
         <div class="edu-item">
           <div class="edu-degree">Professional Certifications</div>
@@ -2099,14 +1992,14 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
     <div class="contact-links">
       <a href="mailto:danish.ahmed.1623@gmail.com" class="contact-link">
         <div class="cl-left">
-          <div class="cl-icon">✉</div>
+          <div class="cl-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg></div>
           <div><div class="cl-label">Email</div><div class="cl-value">danish.ahmed.1623@gmail.com</div></div>
         </div>
         <span class="cl-arrow">→</span>
       </a>
       <a href="tel:+923122166636" class="contact-link">
         <div class="cl-left">
-          <div class="cl-icon">✆</div>
+          <div class="cl-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg></div>
           <div><div class="cl-label">Phone / WhatsApp</div><div class="cl-value">+92 312 216 6636</div></div>
         </div>
         <span class="cl-arrow">→</span>
@@ -2138,7 +2031,7 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
     <div class="open-to">
       <span>🇺🇸 USA</span><span>🇨🇦 Canada</span>
       <span>🇪🇺 Europe</span><span>🇦🇪 UAE</span>
-      <span>🌐 Remote-First</span>
+      <span>Remote-First</span>
     </div>
     <div class="footer-sig" aria-hidden="true">Danish Ahmed</div>
   </div>
@@ -2146,45 +2039,11 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid 
 </main>
 
 <script>
-// Cursor glow
-const glow = document.getElementById('cursorGlow');
-document.addEventListener('mousemove', e => {
-  glow.style.left = e.clientX + 'px';
-  glow.style.top = e.clientY + 'px';
-});
-
 // Scroll progress
 window.addEventListener('scroll', () => {
   const s = document.documentElement;
   const pct = (s.scrollTop / (s.scrollHeight - s.clientHeight)) * 100;
   document.getElementById('progress').style.width = pct + '%';
-});
-
-// Scroll indicator
-const sections = ['home','skills','experience','projects','about','contact'];
-const dots = document.querySelectorAll('.scroll-dot');
-
-dots.forEach((dot, i) => {
-  dot.addEventListener('click', () => {
-    document.getElementById(sections[i]).scrollIntoView({behavior:'smooth'});
-  });
-});
-
-const io = new IntersectionObserver(entries => {
-  entries.forEach(e => {
-    if (e.isIntersecting) {
-      const idx = sections.indexOf(e.target.id);
-      if (idx >= 0) {
-        dots.forEach(d => d.classList.remove('active'));
-        dots[idx].classList.add('active');
-      }
-    }
-  });
-}, {threshold: 0.4});
-
-sections.forEach(id => {
-  const el = document.getElementById(id);
-  if (el) io.observe(el);
 });
 
 // Reveal on scroll
@@ -2198,21 +2057,6 @@ const revealObserver = new IntersectionObserver(entries => {
 }, {threshold: 0.1});
 
 document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
-
-// Particles
-const container = document.getElementById('particles');
-if (container) {
-  for (let i = 0; i < 18; i++) {
-    const p = document.createElement('div');
-    p.className = 'particle';
-    p.style.left = Math.random() * 50 + '%';
-    p.style.top = (40 + Math.random() * 50) + '%';
-    p.style.animationDuration = (6 + Math.random() * 8) + 's';
-    p.style.animationDelay = (Math.random() * 8) + 's';
-    p.style.width = p.style.height = (1 + Math.random() * 2) + 'px';
-    container.appendChild(p);
-  }
-}
 
 // Smooth nav
 document.querySelectorAll('a[href^="#"]').forEach(a => {
@@ -2233,7 +2077,7 @@ function openOCPage(e) {
             if(proj) proj.scrollIntoView({behavior:'smooth'}); return; }
   // Hide portfolio sections AND fixed chrome (nav, floating widgets) so they
   // don't overlay the OpenClaw page.
-  document.querySelectorAll('body > section, body > .gold-rule, body > nav, body > .progress-ring, body > .hire-float, body > .scroll-indicator, body > .cursor-glow, body > #progress').forEach(el => {
+  document.querySelectorAll('body > header, body > main, body > .nav-overlay, body > #progress').forEach(el => {
     el.dataset.ocHidden = '1';
     el.style.display = 'none';
   });
@@ -2313,10 +2157,6 @@ window.addEventListener('DOMContentLoaded', function () {
 
   <!-- ── HERO ── -->
   <div class="oc-hero">
-    <div class="oc-grid-bg"></div>
-    <div class="oc-orb oc-orb1"></div>
-    <div class="oc-orb oc-orb2"></div>
-    <div class="oc-orb oc-orb3"></div>
 
     <div class="oc-hero-layout">
       <!-- LEFT: Copy -->
@@ -2327,17 +2167,17 @@ window.addEventListener('DOMContentLoaded', function () {
         </div>
         <h1 class="oc-h1">
           Your Business,<br>
-          <em>Running Itself</em><br>
-, 24 Hours a Day
+          <em>Running Itself,</em><br>
+          24 Hours a Day
         </h1>
         <p class="oc-hero-sub">
           OpenClaw connects AI to your existing tools, email, Telegram, WhatsApp, documents, 
           and automates the repetitive work that consumes your team's time.
-          Built in days, not months. Running in production, not in theory.
+          Built in days. Running in production.
         </p>
         <div class="oc-hero-btns">
           <a href="https://calendly.com/danish-ahmed-1623/ai-publishing-assistant-free-15-min-discovery-call" target="_blank" rel="noopener" class="oc-btn-gold">
-            📅 Book a Free Discovery Call
+            Book a Free Discovery Call
           </a>
           <a href="#oc-how" class="oc-btn-outline" onclick="event.preventDefault();document.getElementById('oc-how').scrollIntoView({behavior:'smooth'})">
             See How It Works →
@@ -2353,7 +2193,6 @@ window.addEventListener('DOMContentLoaded', function () {
 
       <!-- RIGHT: Live widget -->
       <div class="oc-hero-widget">
-        <div class="oc-widget-glow"></div>
         <div class="oc-widget">
           <div class="oc-widget-bar">
             <div class="oc-wb-dot" style="background:#FF5F56;"></div>
@@ -2421,12 +2260,12 @@ window.addEventListener('DOMContentLoaded', function () {
   <div class="oc-section">
     <div class="oc-s-label"><span>The Problem</span></div>
     <h2 class="oc-s-title">Your team is doing work<br>that <em>AI should be doing</em></h2>
-    <p class="oc-s-sub">Every hour spent on repetitive tasks is an hour not spent on growth.</p>
+    <p class="oc-s-sub">Repetitive tasks take time away from the work that grows your business.</p>
     <div class="oc-prob-grid">
-      <div class="oc-prob-card"><div class="oc-prob-icon">📧</div><div class="oc-prob-title">Inbox overload, every day</div><div class="oc-prob-desc">Manually reading, sorting, and replying to hundreds of emails. AI handles 80% of that, instantly, at any hour, across all your inboxes at once.</div></div>
-      <div class="oc-prob-card"><div class="oc-prob-icon">📋</div><div class="oc-prob-title">Leads falling through the cracks</div><div class="oc-prob-desc">WhatsApp and email enquiries going unanswered for hours. Every delayed response is a lost sale. AI responds in seconds, 24 hours a day.</div></div>
-      <div class="oc-prob-card"><div class="oc-prob-icon">🗂</div><div class="oc-prob-title">Documents & reports by hand</div><div class="oc-prob-desc">Generating offers, drafting reports, filling metadata forms manually. These are exactly the tasks AI was built for, and exactly what eats your week.</div></div>
-      <div class="oc-prob-card"><div class="oc-prob-icon">🔄</div><div class="oc-prob-title">Tools that don't talk to each other</div><div class="oc-prob-desc">CRM, email, WhatsApp, spreadsheets, they're islands. OpenClaw bridges them into a single flowing system that runs without your involvement.</div></div>
+      <div class="oc-prob-card"><div class="oc-prob-title">Inbox overload, every day</div><div class="oc-prob-desc">Reading, sorting and replying to hundreds of emails by hand. AI can handle much of that at any hour, across all your inboxes.</div></div>
+      <div class="oc-prob-card"><div class="oc-prob-title">Leads falling through the cracks</div><div class="oc-prob-desc">WhatsApp and email enquiries sit unanswered for hours. An AI assistant can reply within seconds, at any hour.</div></div>
+      <div class="oc-prob-card"><div class="oc-prob-title">Documents & reports by hand</div><div class="oc-prob-desc">Offers, reports and metadata forms filled in by hand. These repeat every week and take a lot of time.</div></div>
+      <div class="oc-prob-card"><div class="oc-prob-title">Tools that don't talk to each other</div><div class="oc-prob-desc">CRM, email, WhatsApp and spreadsheets each sit on their own. OpenClaw connects them into one system that runs on its own.</div></div>
     </div>
   </div>
 
@@ -2444,15 +2283,15 @@ window.addEventListener('DOMContentLoaded', function () {
         </div>
         <div class="oc-step">
           <div class="oc-step-num-wrap"><div class="oc-step-num">2</div><div class="oc-step-line"></div></div>
-          <div><div class="oc-step-title">Custom Build, 3 to 7 Days</div><div class="oc-step-desc">No templates. A bespoke AI system built around your tools, your voice, and your workflow, on hardened private infrastructure with full security from day one.</div></div>
+          <div><div class="oc-step-title">Custom Build, 3 to 7 Days</div><div class="oc-step-desc">No templates. An AI system built around your tools, your voice and your workflow, on private infrastructure with security set up from day one.</div></div>
         </div>
         <div class="oc-step">
           <div class="oc-step-num-wrap"><div class="oc-step-num">3</div><div class="oc-step-line"></div></div>
-          <div><div class="oc-step-title">Go Live + Full Handover</div><div class="oc-step-desc">Your system goes live. You receive full documentation, a deployment runbook, testing guide, and a plain-English daily use guide so your team owns it confidently.</div></div>
+          <div><div class="oc-step-title">Go Live + Full Handover</div><div class="oc-step-desc">Your system goes live. You receive full documentation, a deployment runbook, testing guide, and a plain-English daily use guide so your team can run it themselves.</div></div>
         </div>
         <div class="oc-step">
           <div class="oc-step-num-wrap"><div class="oc-step-num">4</div></div>
-          <div><div class="oc-step-title">Monthly Retainer, Grow & Expand</div><div class="oc-step-desc">Ongoing improvements, new phases, priority support. Your automation compounds as your business grows, exactly as OpenClaw did from Phase 1 through Phase 6.</div></div>
+          <div><div class="oc-step-title">Monthly Retainer, Grow & Expand</div><div class="oc-step-desc">Ongoing improvements, new phases, priority support. Your automation grows with your business, as OpenClaw did from Phase 1 through Phase 6.</div></div>
         </div>
       </div>
       <div class="oc-terminal">
@@ -2485,17 +2324,17 @@ window.addEventListener('DOMContentLoaded', function () {
   <div class="oc-section" id="oc-features">
     <div class="oc-s-label"><span>Capabilities</span></div>
     <h2 class="oc-s-title">Everything your<br><em>AI system</em> can do</h2>
-    <p class="oc-s-sub">Every feature listed here is running in production for a real client. Not a demo. Not a prototype. Production AI.</p>
+    <p class="oc-s-sub">Every feature listed here runs in production for a real client.</p>
     <div class="oc-feat-grid">
-      <div class="oc-feat"><div class="oc-feat-icon">✉</div><div class="oc-feat-title">Multi-Inbox Email</div><div class="oc-feat-desc">Gmail, IONOS, and AOL monitored every 30 mins. Urgent emails flagged immediately. Draft replies from any account, all via Telegram.</div></div>
-      <div class="oc-feat"><div class="oc-feat-icon">🎙</div><div class="oc-feat-title">Full Voice Layer</div><div class="oc-feat-desc">Telegram voice notes, a custom wake word on a Mac Mini, and live phone calls via Twilio, speak from anywhere, hear back in a natural American voice. Accuracy: reliable.</div></div>
-      <div class="oc-feat"><div class="oc-feat-icon">🤖</div><div class="oc-feat-title">Browser Automation</div><div class="oc-feat-desc">The assistant logs into Draft2Digital overnight and fills every metadata field, title, BISAC, keywords, description, for every queued guide. You review and click Publish in the morning.</div></div>
-      <div class="oc-feat"><div class="oc-feat-icon">📚</div><div class="oc-feat-title">Catalog Intelligence</div><div class="oc-feat-desc">The full guide catalogue is indexed. Ask anything about your catalog, coverage gaps, topic overlap, trending destinations. Instant answers, no searching.</div></div>
-      <div class="oc-feat"><div class="oc-feat-icon">🧠</div><div class="oc-feat-title">Second Brain</div><div class="oc-feat-desc">Speak or type any idea, the assistant files it, scores market potential (6-point system with Brave Search + catalog gap analysis), and surfaces the top 3 every Monday.</div></div>
-      <div class="oc-feat"><div class="oc-feat-icon">💰</div><div class="oc-feat-title">Royalty Monitor</div><div class="oc-feat-desc">10 distribution platforms checked every hour. Payment confirmation emails detected automatically. Alerts sent to Telegram, no manual platform-hopping ever again.</div></div>
-      <div class="oc-feat"><div class="oc-feat-icon">📱</div><div class="oc-feat-title">Social Media Manager</div><div class="oc-feat-desc">AI-drafted posts for Facebook, Instagram, TikTok, and Twitter/X, in your voice, on demand, ready to approve and post. No copywriter required.</div></div>
-      <div class="oc-feat"><div class="oc-feat-icon">📊</div><div class="oc-feat-title">Weekly Trend Report</div><div class="oc-feat-desc">Every Monday 7:05am, trending travel destinations cross-referenced against your catalog. Publishing opportunities surfaced before competitors see them.</div></div>
-      <div class="oc-feat"><div class="oc-feat-icon">🔒</div><div class="oc-feat-title">Hardened Infrastructure</div><div class="oc-feat-desc">SSH key-only, UFW firewall, Fail2ban, Tailscale private networking, non-root Docker, localhost-only binding. Protected against CVE-2026-25253, verified.</div></div>
+      <div class="oc-feat"><div class="oc-feat-title">Multi-Inbox Email</div><div class="oc-feat-desc">Gmail, IONOS, and AOL monitored every 30 mins. Urgent emails flagged immediately. Draft replies from any account, all via Telegram.</div></div>
+      <div class="oc-feat"><div class="oc-feat-title">Full Voice Layer</div><div class="oc-feat-desc">Telegram voice notes, a custom wake word on a Mac Mini, and live phone calls via Twilio, speak from anywhere, hear back in a natural American voice. Accuracy: reliable.</div></div>
+      <div class="oc-feat"><div class="oc-feat-title">Browser Automation</div><div class="oc-feat-desc">The assistant logs into Draft2Digital overnight and fills every metadata field, title, BISAC, keywords, description, for every queued guide. You review and click Publish in the morning.</div></div>
+      <div class="oc-feat"><div class="oc-feat-title">Catalog Intelligence</div><div class="oc-feat-desc">The full guide catalogue is indexed. Ask anything about your catalog, coverage gaps, topic overlap, trending destinations. Instant answers, no searching.</div></div>
+      <div class="oc-feat"><div class="oc-feat-title">Second Brain</div><div class="oc-feat-desc">Speak or type any idea, the assistant files it, scores market potential (6-point system with Brave Search + catalog gap analysis), and surfaces the top 3 every Monday.</div></div>
+      <div class="oc-feat"><div class="oc-feat-title">Royalty Monitor</div><div class="oc-feat-desc">10 distribution platforms checked every hour. Payment confirmation emails detected automatically. Alerts sent to Telegram, no manual platform-hopping ever again.</div></div>
+      <div class="oc-feat"><div class="oc-feat-title">Social Media Manager</div><div class="oc-feat-desc">AI-drafted posts for Facebook, Instagram, TikTok, and Twitter/X, in your voice, on demand, ready to approve and post. No copywriter required.</div></div>
+      <div class="oc-feat"><div class="oc-feat-title">Weekly Trend Report</div><div class="oc-feat-desc">Every Monday 7:05am, trending travel destinations cross-referenced against your catalog. Publishing opportunities surfaced before competitors see them.</div></div>
+      <div class="oc-feat"><div class="oc-feat-title">Hardened Infrastructure</div><div class="oc-feat-desc">SSH key-only, UFW firewall, Fail2ban, Tailscale private networking, non-root Docker, localhost-only binding. Protected against CVE-2026-25253, verified.</div></div>
     </div>
   </div>
 
@@ -2519,7 +2358,7 @@ window.addEventListener('DOMContentLoaded', function () {
           <li>Phase 6, a third inbox added to unified monitoring</li>
           <li>Runs entirely on infrastructure the client already owned.</li>
         </ul>
-        <p style="font-size:0.72rem;color:rgba(249,245,238,0.4);margin-top:1rem;font-style:italic;">Early case-study pricing, reduced setup fee in exchange for a public case study and testimonial. Current pricing is scope-based; see below.</p>
+        <p style="font-size:0.78rem;color:rgba(249,245,238,0.56);margin-top:1rem;font-style:italic;">Early case-study pricing, reduced setup fee in exchange for a public case study and testimonial. Current pricing is scope-based; see below.</p>
       </div>
       <div>
         <div class="oc-case-metrics">
@@ -2537,13 +2376,12 @@ window.addEventListener('DOMContentLoaded', function () {
     <div class="oc-s-label"><span>See It Live</span></div>
     <h2 class="oc-s-title">See the assistant<br><em>in action</em></h2>
     <div style="max-width:760px;margin:0 auto;text-align:center;background:linear-gradient(180deg,#0d1b2e 0%,#0a1524 100%);border:1px solid rgba(201,168,76,0.2);border-radius:12px;padding:3rem 2rem;">
-      <div style="font-size:2.2rem;margin-bottom:0.8rem;">🎬</div>
       <p style="font-size:1.05rem;color:rgba(249,245,238,0.85);line-height:1.7;max-width:560px;margin:0 auto 1.6rem;">
         Want to watch the assistant process a real guide and generate a full Draft2Digital submission, 
         live, end to end? I'll walk you through the running system on a free 15-minute call.
       </p>
       <a href="https://calendly.com/danish-ahmed-1623/ai-publishing-assistant-free-15-min-discovery-call" target="_blank" rel="noopener" class="oc-btn-gold">
-        📅 Book a Live Walkthrough
+        Book a Live Walkthrough
       </a>
     </div>
   </div>
@@ -2629,9 +2467,9 @@ window.addEventListener('DOMContentLoaded', function () {
     <p style="font-size:0.85rem;font-weight:300;line-height:1.8;color:rgba(249,245,238,0.55);max-width:640px;margin-bottom:2.2rem;">No flat rate for "an AI assistant", a single Telegram bot and a 17-feature system with email, voice, and browser automation are different builds. Pricing below reflects standard 2026 market rates for custom AI agent development, not marketplace-template pricing.</p>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5px;background:rgba(201,168,76,0.1);border-radius:6px;overflow:hidden;">
       <div style="background:#0D1B2E;padding:2rem 1.6rem;">
-        <div style="font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:0.6rem;">Starter</div>
+        <div style="font-size:0.78rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:0.6rem;">Starter</div>
         <div style="font-size:1.7rem;color:var(--ivory);font-family:var(--serif);margin-bottom:0.3rem;">$600</div>
-        <div style="font-size:0.72rem;color:rgba(249,245,238,0.45);margin-bottom:1.2rem;">setup · $200/mo</div>
+        <div style="font-size:0.78rem;color:rgba(249,245,238,0.56);margin-bottom:1.2rem;">setup · $200/mo</div>
         <ul style="list-style:none;display:flex;flex-direction:column;gap:0.55rem;">
           <li style="font-size:0.78rem;color:rgba(249,245,238,0.65);padding-left:1rem;position:relative;">Single-channel bot (Telegram or WhatsApp)</li>
           <li style="font-size:0.78rem;color:rgba(249,245,238,0.65);padding-left:1rem;position:relative;">One core workflow, one integration</li>
@@ -2639,9 +2477,9 @@ window.addEventListener('DOMContentLoaded', function () {
         </ul>
       </div>
       <div style="background:#0D1B2E;padding:2rem 1.6rem;border-top:2px solid var(--gold);">
-        <div style="font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:0.6rem;">Standard</div>
+        <div style="font-size:0.78rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:0.6rem;">Standard</div>
         <div style="font-size:1.7rem;color:var(--ivory);font-family:var(--serif);margin-bottom:0.3rem;">$2,200</div>
-        <div style="font-size:0.72rem;color:rgba(249,245,238,0.45);margin-bottom:1.2rem;">setup · $300/mo</div>
+        <div style="font-size:0.78rem;color:rgba(249,245,238,0.56);margin-bottom:1.2rem;">setup · $300/mo</div>
         <ul style="list-style:none;display:flex;flex-direction:column;gap:0.55rem;">
           <li style="font-size:0.78rem;color:rgba(249,245,238,0.65);padding-left:1rem;position:relative;">Everything in Starter</li>
           <li style="font-size:0.78rem;color:rgba(249,245,238,0.65);padding-left:1rem;position:relative;">Multi-account email read/reply</li>
@@ -2650,9 +2488,9 @@ window.addEventListener('DOMContentLoaded', function () {
         </ul>
       </div>
       <div style="background:#0D1B2E;padding:2rem 1.6rem;">
-        <div style="font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:0.6rem;">Full System</div>
+        <div style="font-size:0.78rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:0.6rem;">Full System</div>
         <div style="font-size:1.7rem;color:var(--ivory);font-family:var(--serif);margin-bottom:0.3rem;">$4,200</div>
-        <div style="font-size:0.72rem;color:rgba(249,245,238,0.45);margin-bottom:1.2rem;">setup · $400/mo</div>
+        <div style="font-size:0.78rem;color:rgba(249,245,238,0.56);margin-bottom:1.2rem;">setup · $400/mo</div>
         <ul style="list-style:none;display:flex;flex-direction:column;gap:0.55rem;">
           <li style="font-size:0.78rem;color:rgba(249,245,238,0.65);padding-left:1rem;position:relative;">Everything in Standard</li>
           <li style="font-size:0.78rem;color:rgba(249,245,238,0.65);padding-left:1rem;position:relative;">Browser automation / form-fill workflows</li>
@@ -2661,7 +2499,7 @@ window.addEventListener('DOMContentLoaded', function () {
         </ul>
       </div>
     </div>
-    <p style="font-size:0.7rem;color:rgba(249,245,238,0.35);margin-top:1rem;">Reference ranges only, exact quote follows a free scoping call based on your actual workflows and integrations.</p>
+    <p style="font-size:0.78rem;color:rgba(249,245,238,0.56);margin-top:1rem;">Reference ranges only, exact quote follows a free scoping call based on your actual workflows and integrations.</p>
   </div>
 
   <div class="oc-divider"></div>
@@ -2674,7 +2512,7 @@ window.addEventListener('DOMContentLoaded', function () {
       <div class="oc-faq-item"><button class="oc-faq-q" onclick="toggleOCFaq(this)"><span class="oc-faq-qt">How fast can you actually build and deploy?</span><span class="oc-faq-ic">+</span></button><div class="oc-faq-a"><p>Phase 1 (27 deliverables, full server setup, security hardening, all integrations) was certified complete March 3, 2026, 3 days against a 2-week estimate. Phase 2 (13 features) followed on March 15. Most new systems go live within 3–7 business days.</p></div></div>
       <div class="oc-faq-item"><button class="oc-faq-q" onclick="toggleOCFaq(this)"><span class="oc-faq-qt">What does "built on infrastructure you already own" mean?</span><span class="oc-faq-ic">+</span></button><div class="oc-faq-a"><p>Every expansion phase for the assistant was built on the Hetzner VPS, Mac Mini, and Tailscale tunnel the client already paid for. No new servers, no new hardware. The system grows on its own foundation, this is how we design from day one.</p></div></div>
       <div class="oc-faq-item"><button class="oc-faq-q" onclick="toggleOCFaq(this)"><span class="oc-faq-qt">What tools and platforms do you integrate with?</span><span class="oc-faq-ic">+</span></button><div class="oc-faq-a"><p>Gmail, IONOS, AOL, Outlook, Telegram, WhatsApp Business, Zoho Sheets, Google Drive, OneDrive, Draft2Digital, Brave Search, ElevenLabs, Twilio, and most tools with an API. Your stack is mapped in the discovery call.</p></div></div>
-      <div class="oc-faq-item"><button class="oc-faq-q" onclick="toggleOCFaq(this)"><span class="oc-faq-qt">Is my data secure?</span><span class="oc-faq-ic">+</span></button><div class="oc-faq-a"><p>Your system runs on your own private server. SSH key-only auth, UFW firewall, Fail2ban, Tailscale private networking, non-root Docker, localhost-only gateway. Zero credentials stored in config files. Also categorically protected against CVE-2026-25253, a February 2026 exploit affecting 40,000+ exposed AI agent instances.</p></div></div>
+      <div class="oc-faq-item"><button class="oc-faq-q" onclick="toggleOCFaq(this)"><span class="oc-faq-qt">Is my data secure?</span><span class="oc-faq-ic">+</span></button><div class="oc-faq-a"><p>Your system runs on your own private server. SSH key-only auth, UFW firewall, Fail2ban, Tailscale private networking, non-root Docker, localhost-only gateway. Zero credentials stored in config files. It is also set up to avoid CVE-2026-25253, a February 2026 exploit affecting exposed AI agent instances.</p></div></div>
       <div class="oc-faq-item"><button class="oc-faq-q" onclick="toggleOCFaq(this)"><span class="oc-faq-qt">What does it cost?</span><span class="oc-faq-ic">+</span></button><div class="oc-faq-a"><p>Pricing is scoped to what you need. A single-channel bot with one workflow starts around $600. Multi-feature systems with email, voice, and several integrations run $2,000-3,000. Full systems with browser automation and a data intelligence layer run $4,000+. Monthly retainer from $200/month depending on system complexity. Exact quote follows a free 15-minute scoping call, no hidden fees.</p></div></div>
       <div class="oc-faq-item"><button class="oc-faq-q" onclick="toggleOCFaq(this)"><span class="oc-faq-qt">Do I need technical knowledge to use it?</span><span class="oc-faq-ic">+</span></button><div class="oc-faq-a"><p>No. The interface is Telegram, WhatsApp, or voice. Full documentation, a plain-English daily use guide, testing guide, and walkthroughs delivered at handover. The client manages 17 live features without any engineering background.</p></div></div>
     </div>
@@ -2691,10 +2529,10 @@ window.addEventListener('DOMContentLoaded', function () {
         <span class="oc-perk">Map your highest-value automations</span>
         <span class="oc-perk">Realistic timeline & cost estimate</span>
         <span class="oc-perk">No sales pressure, no jargon</span>
-        <span class="oc-perk">Walk away with clarity either way</span>
+        <span class="oc-perk">You leave with a clear answer either way</span>
       </div>
       <a href="https://calendly.com/danish-ahmed-1623/ai-publishing-assistant-free-15-min-discovery-call" target="_blank" rel="noopener" class="oc-book-btn">
-        📅 Book Your Free Discovery Call
+        Book Your Free Discovery Call
       </a>
       <div class="oc-cta-note">Or WhatsApp: +92 312 216 6636 · Responds within 2 hours</div>
     </div>
@@ -2710,106 +2548,10 @@ window.addEventListener('DOMContentLoaded', function () {
 <script>
 // ══ ANIME.JS POWERED ENHANCEMENTS ══
 
-// ── Typewriter effect ──
-(function() {
-  const el = document.getElementById('typewriterTarget');
-  if (!el) return;
-  const phrases = [
-    'Full-Stack & AI Systems Engineer',
-    'Production software, end to end',
-    'Production LLM Applications',
-    'ML Engineer & Data Scientist',
-    'I ship AI, not prototypes',
-  ];
-  let pi = 0, ci = 0, deleting = false, pausing = false;
-  function tick() {
-    const phrase = phrases[pi];
-    if (pausing) { pausing = false; setTimeout(tick, 1800); return; }
-    if (!deleting) {
-      el.textContent = phrase.slice(0, ++ci);
-      if (ci === phrase.length) { deleting = true; pausing = true; }
-      setTimeout(tick, deleting ? 40 : 65);
-    } else {
-      el.textContent = phrase.slice(0, --ci);
-      if (ci === 0) { deleting = false; pi = (pi + 1) % phrases.length; }
-      setTimeout(tick, 38);
-    }
-  }
-  setTimeout(tick, 1400);
-})();
-
-// ── Scroll progress ring ──
-(function() {
-  const ring = document.getElementById('progressRing');
-  const prog = document.getElementById('ringProgress');
-  const lbl  = document.getElementById('ringLabel');
-  const circ = 2 * Math.PI * 20;
-  if(prog) prog.style.strokeDasharray = circ;
-  window.addEventListener('scroll', () => {
-    const s   = document.documentElement;
-    const pct = s.scrollTop / (s.scrollHeight - s.clientHeight);
-    if(prog) prog.style.strokeDashoffset = circ * (1 - pct);
-    if(lbl)  lbl.textContent = Math.round(pct * 100) + '%';
-    if(ring) ring.classList.toggle('show', s.scrollTop > 300);
-  });
-  if(ring) ring.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
-})();
-
-// ── Floating hire-me bar ──
-(function() {
-  const bar = document.getElementById('hireFloat');
-  if(!bar) return;
-  window.addEventListener('scroll', () => {
-    const s   = document.documentElement;
-    const pct = s.scrollTop / (s.scrollHeight - s.clientHeight);
-    bar.classList.toggle('show', s.scrollTop > 500 && pct < 0.92);
-  });
-})();
-
-// ── Tilt effect on project + skill cards ──
-(function() {
-  function addTilt(selector, rx, ry) {
-    document.querySelectorAll(selector).forEach(card => {
-      card.style.transition = 'transform 0.1s linear, box-shadow 0.3s, border-color 0.35s';
-      card.addEventListener('mousemove', e => {
-        const r = card.getBoundingClientRect();
-        const x = (e.clientX - r.left) / r.width  - 0.5;
-        const y = (e.clientY - r.top)  / r.height - 0.5;
-        card.style.transform = `perspective(700px) rotateX(${-y*ry}deg) rotateY(${x*rx}deg) translateY(-4px)`;
-      });
-      card.addEventListener('mouseleave', () => {
-        card.style.transition = 'transform 0.5s ease, box-shadow 0.3s, border-color 0.35s';
-        card.style.transform = '';
-        setTimeout(() => { card.style.transition = 'transform 0.1s linear, box-shadow 0.3s, border-color 0.35s'; }, 500);
-      });
-    });
-  }
-  addTilt('.proj-card', 6, 5);
-  addTilt('.skill-card', 4, 4);
-  addTilt('.oc-phase-card', 5, 4);
-  addTilt('.oc-feat', 4, 4);
-})();
-
-// ── Magnetic buttons ──
-(function() {
-  document.querySelectorAll('.btn-primary, .nav-cta, .oc-book-btn').forEach(btn => {
-    btn.addEventListener('mousemove', e => {
-      const r = btn.getBoundingClientRect();
-      const x = (e.clientX - r.left - r.width  / 2) * 0.2;
-      const y = (e.clientY - r.top  - r.height / 2) * 0.2;
-      btn.style.transform = `translate(${x}px, ${y}px)`;
-    });
-    btn.addEventListener('mouseleave', () => {
-      btn.style.transition = 'transform 0.4s cubic-bezier(.34,1.56,.64,1)';
-      btn.style.transform  = '';
-      setTimeout(() => btn.style.transition = '', 400);
-    });
-  });
-})();
-
 // Wait for anime.js to load then run anime-specific code
 window.addEventListener('load', function() {
   if (typeof anime === 'undefined') return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   // ── Hero name letter animation ──
   (function() {
