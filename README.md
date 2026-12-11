@@ -19,7 +19,7 @@ end-to-end automation deployed on hardened infrastructure. Available for global 
 |---|---|---|
 | **OpenClaw** | 24/7 AI publishing assistant for a US travel-guide publisher | 27 deliverables in 3 days |
 | **WhatsApp AI Agent** | AI order-handling agent for a Latvian e-commerce client | Lead qualification, stock lookup and offers, with human handoff for payment |
-| **Blink** | RAG policy assistant | Top 5, KIET FYP Showcase 2025 · locally run LLM, role-scoped answers |
+| **Blink** | RAG policy assistant | Top 5 final year projects, KIET (2025) · locally run LLM, role-scoped answers |
 | **AQI Forecasting** | ML air-quality forecasting system | Live 72-hour forecasts (Ridge Regression) |
 | **Healthcare Translation** | Real-time speech-to-text medical translation web app | Deployed live |
 | **AKU Power BI Documentation** | User guides and technical documentation for 8 institutional dashboards | Tutorial video, presented to the Director of IDAR |
