@@ -23,12 +23,12 @@ end-to-end automation deployed on hardened infrastructure. Available for global 
 | **AQI Forecasting** | ML air-quality forecasting system | Live 72-hour forecasts (Ridge Regression) |
 | **Healthcare Translation** | Real-time speech-to-text medical translation web app | Deployed live |
 | **AKU Power BI Documentation** | User guides and technical documentation for 8 institutional dashboards | Tutorial video, presented to the Director of IDAR |
-| **Barakah Abaya** | Production e-commerce platform (Next.js 16, Payload CMS, PostgreSQL) | 31 audit fixes · 63 E2E + 319 Vitest tests |
+| **Barakah Abaya** | Production e-commerce platform (Next.js 16, Payload CMS, PostgreSQL) | 31 audit fixes · 63 E2E + 244 unit + 96 integration tests |
 | **DataRaasta** | Private file-sharing web app on Google Drive (Cloudflare Workers, D1, React) | Browser-to-Drive uploads, owner token stored encrypted |
 
 ## Tech
 
-**AI/ML:** Python · LLMs · RAG · FAISS · Claude API · OpenAI API · Hugging Face · scikit-learn · TensorFlow
+**AI/ML:** Python · LLMs · RAG · FAISS · Claude API · OpenAI API · Hugging Face · scikit-learn
 **Backend/Automation:** FastAPI · Docker · n8n · Telegram/WhatsApp APIs · Hetzner VPS · REST · Bash · Cron
 **Data:** SQL Server · MongoDB · Power BI · pandas · Plotly · Streamlit · ETL/ELT
 
